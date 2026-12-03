@@ -1,0 +1,11 @@
+{
+  "validated": true,
+  "scenario_rows": 768,
+  "timings": 720,
+  "faults": 32,
+  "hard_crashes": 24,
+  "availability": 13,
+  "source_corruption_full_delivered": 16,
+  "source_corruption_ref_quarantined": 16,
+  "unsafe_local_debits": 0
+}

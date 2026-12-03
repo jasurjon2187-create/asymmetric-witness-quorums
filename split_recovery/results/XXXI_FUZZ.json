@@ -1,0 +1,10 @@
+{
+  "trials": 512,
+  "prior_final_cases": 256,
+  "split_cases": 256,
+  "malicious_status_resigned": 159,
+  "fake_bad_view_rejected": 256,
+  "prior_final_invariant_ok": 256,
+  "split_recovered": 256,
+  "forged_prepare_quorums": 0
+}

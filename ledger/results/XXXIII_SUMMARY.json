@@ -1,0 +1,153 @@
+{
+  "stage": "XXXIII",
+  "method": "synthetic, Python Ed25519 SQLite WAL FULL synchronous, no WAN or settlement",
+  "scenario_cases": 768,
+  "recorded_unsafe_local_debits": 0,
+  "fault_cases": 32,
+  "fault_invariant_passes": 32,
+  "time_samples": 720,
+  "availability_cases": 13,
+  "delivery": [
+    {
+      "f": 1,
+      "method": "FULL",
+      "delivered": 120,
+      "elapsed_ms": 371.171
+    },
+    {
+      "f": 1,
+      "method": "REF",
+      "delivered": 120,
+      "elapsed_ms": 352.191
+    },
+    {
+      "f": 2,
+      "method": "FULL",
+      "delivered": 120,
+      "elapsed_ms": 455.493
+    },
+    {
+      "f": 2,
+      "method": "REF",
+      "delivered": 120,
+      "elapsed_ms": 494.745
+    }
+  ],
+  "timings": {
+    "f1": {
+      "NONE": {
+        "n": 120,
+        "median_ms": 1.556811,
+        "mean_ms": 1.767148,
+        "median_local_outbox_bytes": 0.0,
+        "median_external_evidence_packet_bytes": 2181.0
+      },
+      "FULL": {
+        "n": 120,
+        "median_ms": 1.581062,
+        "mean_ms": 1.785417,
+        "median_local_outbox_bytes": 2181.0,
+        "median_external_evidence_packet_bytes": 2181.0
+      },
+      "REF": {
+        "n": 120,
+        "median_ms": 1.638331,
+        "mean_ms": 1.756158,
+        "median_local_outbox_bytes": 181.0,
+        "median_external_evidence_packet_bytes": 2181.0
+      },
+      "REF_MINUS_FULL_PAIRED": {
+        "mean_diff_ms": -0.029258,
+        "bootstrap95_ms": [
+          -0.247486,
+          0.153375
+        ],
+        "n": 120
+      }
+    },
+    "f2": {
+      "NONE": {
+        "n": 120,
+        "median_ms": 2.222438,
+        "mean_ms": 2.419783,
+        "median_local_outbox_bytes": 0.0,
+        "median_external_evidence_packet_bytes": 2629.0
+      },
+      "FULL": {
+        "n": 120,
+        "median_ms": 2.180235,
+        "mean_ms": 2.306225,
+        "median_local_outbox_bytes": 2629.0,
+        "median_external_evidence_packet_bytes": 2629.0
+      },
+      "REF": {
+        "n": 120,
+        "median_ms": 2.186405,
+        "mean_ms": 2.345266,
+        "median_local_outbox_bytes": 181.0,
+        "median_external_evidence_packet_bytes": 2629.0
+      },
+      "REF_MINUS_FULL_PAIRED": {
+        "mean_diff_ms": 0.039041,
+        "bootstrap95_ms": [
+          -0.085582,
+          0.178253
+        ],
+        "n": 120
+      }
+    }
+  },
+  "sizes": [
+    {
+      "f": 1,
+      "method": "NONE",
+      "rows": 120,
+      "db_file_bytes": 557056,
+      "outbox_payload_bytes": 0,
+      "external_evidence_total_bytes": 261772
+    },
+    {
+      "f": 1,
+      "method": "FULL",
+      "rows": 120,
+      "db_file_bytes": 1048576,
+      "outbox_payload_bytes": 261772,
+      "external_evidence_total_bytes": 261772
+    },
+    {
+      "f": 1,
+      "method": "REF",
+      "rows": 120,
+      "db_file_bytes": 581632,
+      "outbox_payload_bytes": 21730,
+      "external_evidence_total_bytes": 261772
+    },
+    {
+      "f": 2,
+      "method": "NONE",
+      "rows": 120,
+      "db_file_bytes": 557056,
+      "outbox_payload_bytes": 0,
+      "external_evidence_total_bytes": 315532
+    },
+    {
+      "f": 2,
+      "method": "FULL",
+      "rows": 120,
+      "db_file_bytes": 1048576,
+      "outbox_payload_bytes": 315532,
+      "external_evidence_total_bytes": 315532
+    },
+    {
+      "f": 2,
+      "method": "REF",
+      "rows": 120,
+      "db_file_bytes": 581632,
+      "outbox_payload_bytes": 21730,
+      "external_evidence_total_bytes": 315532
+    }
+  ],
+  "positive_and_negative_findings": [],
+  "hard_crash_cases": 24,
+  "hard_crash_matches": 24
+}

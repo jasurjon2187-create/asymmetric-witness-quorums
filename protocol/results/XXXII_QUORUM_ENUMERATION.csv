@@ -1,0 +1,8 @@
+f,n,q,bad_count,configurations,honest_intersection,unsafe_signer_intersections
+1,4,3,0,16,16,0
+1,4,3,1,64,64,0
+1,4,3,2,96,84,12
+2,7,5,0,441,441,0
+2,7,5,1,3087,3087,0
+2,7,5,2,9261,9261,0
+2,7,5,3,15435,15225,210

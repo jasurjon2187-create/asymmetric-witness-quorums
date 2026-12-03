@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-06",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "sqlite": "3.46.1",
+  "cryptography": "46.0.4",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "prior_stage": "XXX",
+  "prior_sha256": "03980b3a22bddacb16cb910bf29a98fbdd488731180817653e9ef309eceae1e2",
+  "prior_byte_identical_to_original": true,
+  "study": "XXXI synthetic signed view change prototype",
+  "data": "Synthetic only, no banking accounts and no deployed witnesses"
+}

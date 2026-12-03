@@ -1,0 +1,20 @@
+{
+  "fits": {
+    "T": {
+      "intercept": 442.1,
+      "bytes_per_witness": 71.12
+    },
+    "V": {
+      "intercept": 922.3,
+      "bytes_per_witness": 150.23
+    },
+    "A": {
+      "intercept": 446.1,
+      "bytes_per_witness": 75.12
+    },
+    "A_EXEC": {
+      "intercept": 1104.3,
+      "bytes_per_witness": 150.23
+    }
+  }
+}

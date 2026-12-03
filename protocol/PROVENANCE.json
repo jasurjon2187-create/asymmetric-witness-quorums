@@ -1,0 +1,20 @@
+{
+  "stage": "XXXII",
+  "date": "2026-11-06",
+  "synthetic": true,
+  "real_bank_data": false,
+  "external_settlement": false,
+  "independent_witness_organizations": false,
+  "wan_tested": false,
+  "protocol_class": "laboratory asymmetric receipt guard, not full PBFT",
+  "python": "3.13.5",
+  "cryptography": "46.0.4",
+  "assumptions": [
+    "fixed witness set",
+    "up to f corrupted signing keys",
+    "durable witness SQLite local state",
+    "trusted pre-registration of exact transaction hash",
+    "bank execution gated by valid COMMIT FINAL certificate (ledger not implemented)"
+  ],
+  "baseline_prior": "Bank_Himoyasi_XXXI_Bosqich_Tadqiqot_Paketi.zip"
+}

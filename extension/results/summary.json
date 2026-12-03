@@ -1,0 +1,69 @@
+{
+  "profiles": 155,
+  "by_f": {
+    "1": {
+      "profiles": 35,
+      "accepted": 4,
+      "disagreements": 0
+    },
+    "2": {
+      "profiles": 120,
+      "accepted": 10,
+      "disagreements": 0
+    }
+  },
+  "prepared_and_terminal_controls": [
+    {
+      "f": 1,
+      "q": 3,
+      "online": 4,
+      "initial_final": 2,
+      "initial_fence": 2,
+      "final_after_restart": 0,
+      "fence_after_restart": 0,
+      "prior_prepare_qc_valid": true,
+      "stale_prepare_qc_blocked": true
+    },
+    {
+      "f": 2,
+      "q": 5,
+      "online": 7,
+      "initial_final": 3,
+      "initial_fence": 3,
+      "final_after_restart": 0,
+      "fence_after_restart": 0,
+      "prior_prepare_qc_valid": true,
+      "stale_prepare_qc_blocked": true
+    }
+  ],
+  "audit_regression": [
+    {
+      "f": 1,
+      "kind": "COMMIT",
+      "clean_accepted": true,
+      "historical_re_signed_alias_accepted": true,
+      "re_signed_alias_accepted": false
+    },
+    {
+      "f": 1,
+      "kind": "REVOKE",
+      "clean_accepted": true,
+      "historical_re_signed_alias_accepted": true,
+      "re_signed_alias_accepted": false
+    },
+    {
+      "f": 2,
+      "kind": "COMMIT",
+      "clean_accepted": true,
+      "historical_re_signed_alias_accepted": true,
+      "re_signed_alias_accepted": false
+    },
+    {
+      "f": 2,
+      "kind": "REVOKE",
+      "clean_accepted": true,
+      "historical_re_signed_alias_accepted": true,
+      "re_signed_alias_accepted": false
+    }
+  ]
+}

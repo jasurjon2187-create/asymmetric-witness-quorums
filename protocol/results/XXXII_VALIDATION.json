@@ -1,0 +1,10 @@
+{
+  "ok": true,
+  "scenarios": 192,
+  "decisions": 384,
+  "enumerated": 28400,
+  "local_measurements": 960,
+  "fuzz_trials": 512,
+  "fuzz_dual": 0,
+  "bad_key_counterexamples": 2
+}

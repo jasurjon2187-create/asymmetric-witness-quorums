@@ -1,0 +1,1014 @@
+{
+  "service_ms_by_f": {
+    "1": {
+      "A_FENCE": 0.5387,
+      "A_FINAL_C": 1.0687,
+      "A_PREPARE_C": 0.6138,
+      "A_REFUSED_FENCE": 0.1542,
+      "A_REFUSED_FINAL": 0.6827,
+      "A_REFUSED_PREPARE": 0.008,
+      "COLLECTOR_VERIFY_REPORT": 0.1359,
+      "COLLECTOR_VERIFY_REPORT_LOCKED": 0.785,
+      "COLLECTOR_VERIFY_VOTE": 0.1208,
+      "V_FINAL_C": 1.0464,
+      "V_FINAL_R": 0.8949,
+      "V_FINAL_VIEW1": 0.8941,
+      "V_NEWVIEW": 0.3267,
+      "V_NEWVIEW_LOCKED": 0.3932,
+      "V_PREPARE_C": 0.6257,
+      "V_PREPARE_R": 0.5471,
+      "V_PREPARE_VIEW1": 0.8375,
+      "V_PREPARE_VIEW1_LOCKED": 1.6974,
+      "V_REFUSED_FINAL": 0.6672,
+      "V_REFUSED_PREPARE": 0.1808,
+      "V_REFUSED_PREPARE_VIEW1": 0.6821
+    },
+    "2": {
+      "A_FENCE": 0.592,
+      "A_FINAL_C": 1.4425,
+      "A_PREPARE_C": 0.6671,
+      "A_REFUSED_FENCE": 0.1631,
+      "A_REFUSED_FINAL": 0.9686,
+      "A_REFUSED_PREPARE": 0.0095,
+      "COLLECTOR_VERIFY_REPORT": 0.1427,
+      "COLLECTOR_VERIFY_REPORT_LOCKED": 1.0699,
+      "COLLECTOR_VERIFY_VOTE": 0.1266,
+      "V_FINAL_C": 1.3812,
+      "V_FINAL_R": 1.237,
+      "V_FINAL_VIEW1": 1.226,
+      "V_NEWVIEW": 0.3457,
+      "V_NEWVIEW_LOCKED": 0.4247,
+      "V_PREPARE_C": 0.6474,
+      "V_PREPARE_R": 0.6241,
+      "V_PREPARE_VIEW1": 1.1813,
+      "V_PREPARE_VIEW1_LOCKED": 2.3063,
+      "V_REFUSED_FINAL": 0.9467,
+      "V_REFUSED_PREPARE": 0.1978,
+      "V_REFUSED_PREPARE_VIEW1": 0.9793
+    }
+  },
+  "calibration": "SERVICE_CALIBRATION.json",
+  "trials_per_point": 5000,
+  "cross_validation": [
+    {
+      "f": 1,
+      "profile": "LAN",
+      "variant": "A",
+      "schedules": 300,
+      "identical": 300
+    },
+    {
+      "f": 1,
+      "profile": "LAN",
+      "variant": "V",
+      "schedules": 300,
+      "identical": 300
+    },
+    {
+      "f": 1,
+      "profile": "LAN-sequenced",
+      "variant": "A",
+      "schedules": 300,
+      "identical": 300
+    },
+    {
+      "f": 1,
+      "profile": "LAN-sequenced",
+      "variant": "V",
+      "schedules": 300,
+      "identical": 300
+    },
+    {
+      "f": 1,
+      "profile": "WAN-colocated",
+      "variant": "A",
+      "schedules": 275,
+      "identical": 275
+    },
+    {
+      "f": 1,
+      "profile": "WAN-colocated",
+      "variant": "V",
+      "schedules": 275,
+      "identical": 275
+    },
+    {
+      "f": 1,
+      "profile": "WAN-split",
+      "variant": "A",
+      "schedules": 275,
+      "identical": 275
+    },
+    {
+      "f": 1,
+      "profile": "WAN-split",
+      "variant": "V",
+      "schedules": 275,
+      "identical": 275
+    },
+    {
+      "f": 1,
+      "profile": "WAN-payer-near",
+      "variant": "A",
+      "schedules": 275,
+      "identical": 275
+    },
+    {
+      "f": 1,
+      "profile": "WAN-payer-near",
+      "variant": "V",
+      "schedules": 275,
+      "identical": 275
+    },
+    {
+      "f": 1,
+      "profile": "WAN-bank-near",
+      "variant": "A",
+      "schedules": 300,
+      "identical": 300
+    },
+    {
+      "f": 1,
+      "profile": "WAN-bank-near",
+      "variant": "V",
+      "schedules": 300,
+      "identical": 300
+    },
+    {
+      "f": 1,
+      "profile": "WAN-sequenced",
+      "variant": "A",
+      "schedules": 275,
+      "identical": 275
+    },
+    {
+      "f": 1,
+      "profile": "WAN-sequenced",
+      "variant": "V",
+      "schedules": 275,
+      "identical": 275
+    },
+    {
+      "f": 2,
+      "profile": "LAN",
+      "variant": "A",
+      "schedules": 300,
+      "identical": 300
+    },
+    {
+      "f": 2,
+      "profile": "LAN",
+      "variant": "V",
+      "schedules": 300,
+      "identical": 300
+    },
+    {
+      "f": 2,
+      "profile": "LAN-sequenced",
+      "variant": "A",
+      "schedules": 300,
+      "identical": 300
+    },
+    {
+      "f": 2,
+      "profile": "LAN-sequenced",
+      "variant": "V",
+      "schedules": 300,
+      "identical": 300
+    },
+    {
+      "f": 2,
+      "profile": "WAN-colocated",
+      "variant": "A",
+      "schedules": 275,
+      "identical": 275
+    },
+    {
+      "f": 2,
+      "profile": "WAN-colocated",
+      "variant": "V",
+      "schedules": 275,
+      "identical": 275
+    },
+    {
+      "f": 2,
+      "profile": "WAN-split",
+      "variant": "A",
+      "schedules": 275,
+      "identical": 275
+    },
+    {
+      "f": 2,
+      "profile": "WAN-split",
+      "variant": "V",
+      "schedules": 275,
+      "identical": 275
+    },
+    {
+      "f": 2,
+      "profile": "WAN-payer-near",
+      "variant": "A",
+      "schedules": 275,
+      "identical": 275
+    },
+    {
+      "f": 2,
+      "profile": "WAN-payer-near",
+      "variant": "V",
+      "schedules": 275,
+      "identical": 275
+    },
+    {
+      "f": 2,
+      "profile": "WAN-bank-near",
+      "variant": "A",
+      "schedules": 300,
+      "identical": 300
+    },
+    {
+      "f": 2,
+      "profile": "WAN-bank-near",
+      "variant": "V",
+      "schedules": 300,
+      "identical": 300
+    },
+    {
+      "f": 2,
+      "profile": "WAN-sequenced",
+      "variant": "A",
+      "schedules": 275,
+      "identical": 275
+    },
+    {
+      "f": 2,
+      "profile": "WAN-sequenced",
+      "variant": "V",
+      "schedules": 275,
+      "identical": 275
+    }
+  ],
+  "windows": {
+    "f1_LAN": {
+      "peak_stall": 0.2832,
+      "peak_stall_ci95": [
+        0.2708814448236167,
+        0.29585144296403837
+      ],
+      "peak_delta_ms": 1.4,
+      "stall_ge_1pct_from": 1.2,
+      "stall_ge_1pct_to": 1.6,
+      "mean_stall_over_grid": 0.0163,
+      "max_blocked_offline": 0.0,
+      "a_withdraw_deadline_ms": 1.3,
+      "v_withdraw_deadline_ms": 0.0,
+      "a_withdraw_latency_median_at_0": 1.679,
+      "v_withdraw_latency_median_at_0": 15.296,
+      "v_max_undecided": 0.0,
+      "v_peak_view_change": 0.3788
+    },
+    "f1_LAN-sequenced": {
+      "peak_stall": 0.0,
+      "peak_stall_ci95": [
+        0.0,
+        0.000767730137580694
+      ],
+      "peak_delta_ms": -1.0,
+      "stall_ge_1pct_from": null,
+      "stall_ge_1pct_to": null,
+      "mean_stall_over_grid": 0.0,
+      "max_blocked_offline": 0.0,
+      "a_withdraw_deadline_ms": 1.3,
+      "v_withdraw_deadline_ms": -0.1,
+      "a_withdraw_latency_median_at_0": 1.942,
+      "v_withdraw_latency_median_at_0": "",
+      "v_max_undecided": 0.0,
+      "v_peak_view_change": 0.0
+    },
+    "f1_WAN-colocated": {
+      "peak_stall": 0.2078,
+      "peak_stall_ci95": [
+        0.19678006933697953,
+        0.2192685921554227
+      ],
+      "peak_delta_ms": 100.0,
+      "stall_ge_1pct_from": 80.0,
+      "stall_ge_1pct_to": 120.0,
+      "mean_stall_over_grid": 0.0146,
+      "max_blocked_offline": 0.0,
+      "a_withdraw_deadline_ms": 90.0,
+      "v_withdraw_deadline_ms": 0.0,
+      "a_withdraw_latency_median_at_0": 96.277,
+      "v_withdraw_latency_median_at_0": 578.595,
+      "v_max_undecided": 0.0,
+      "v_peak_view_change": 0.4848
+    },
+    "f1_WAN-split": {
+      "peak_stall": 0.4602,
+      "peak_stall_ci95": [
+        0.44642051030124585,
+        0.4740406010177056
+      ],
+      "peak_delta_ms": 100.0,
+      "stall_ge_1pct_from": 70.0,
+      "stall_ge_1pct_to": 130.0,
+      "mean_stall_over_grid": 0.0387,
+      "max_blocked_offline": 0.0,
+      "a_withdraw_deadline_ms": 80.0,
+      "v_withdraw_deadline_ms": 0.0,
+      "a_withdraw_latency_median_at_0": 96.599,
+      "v_withdraw_latency_median_at_0": 592.708,
+      "v_max_undecided": 0.0,
+      "v_peak_view_change": 0.658
+    },
+    "f1_WAN-payer-near": {
+      "peak_stall": 0.2492,
+      "peak_stall_ci95": [
+        0.2374059337009399,
+        0.26137915973607057
+      ],
+      "peak_delta_ms": 140.0,
+      "stall_ge_1pct_from": 120.0,
+      "stall_ge_1pct_to": 160.0,
+      "mean_stall_over_grid": 0.0164,
+      "max_blocked_offline": 0.0,
+      "a_withdraw_deadline_ms": 130.0,
+      "v_withdraw_deadline_ms": 40.0,
+      "a_withdraw_latency_median_at_0": 9.15,
+      "v_withdraw_latency_median_at_0": 18.69,
+      "v_max_undecided": 0.0,
+      "v_peak_view_change": 0.4644
+    },
+    "f1_WAN-bank-near": {
+      "peak_stall": 0.4424,
+      "peak_stall_ci95": [
+        0.42868241375932786,
+        0.45620602875252153
+      ],
+      "peak_delta_ms": -30.0,
+      "stall_ge_1pct_from": -40.0,
+      "stall_ge_1pct_to": -20.0,
+      "mean_stall_over_grid": 0.0117,
+      "max_blocked_offline": 0.0,
+      "a_withdraw_deadline_ms": -40.0,
+      "v_withdraw_deadline_ms": -40.0,
+      "a_withdraw_latency_median_at_0": "",
+      "v_withdraw_latency_median_at_0": "",
+      "v_max_undecided": 0.0,
+      "v_peak_view_change": 0.4628
+    },
+    "f1_WAN-sequenced": {
+      "peak_stall": 0.0,
+      "peak_stall_ci95": [
+        0.0,
+        0.000767730137580694
+      ],
+      "peak_delta_ms": -40.0,
+      "stall_ge_1pct_from": null,
+      "stall_ge_1pct_to": null,
+      "mean_stall_over_grid": 0.0,
+      "max_blocked_offline": 0.0,
+      "a_withdraw_deadline_ms": 90.0,
+      "v_withdraw_deadline_ms": -10.0,
+      "a_withdraw_latency_median_at_0": 103.106,
+      "v_withdraw_latency_median_at_0": "",
+      "v_max_undecided": 0.0,
+      "v_peak_view_change": 0.0
+    },
+    "f2_LAN": {
+      "peak_stall": 0.3838,
+      "peak_stall_ci95": [
+        0.37041426078963,
+        0.3973641596943438
+      ],
+      "peak_delta_ms": 1.7,
+      "stall_ge_1pct_from": 1.5,
+      "stall_ge_1pct_to": 1.9,
+      "mean_stall_over_grid": 0.019,
+      "max_blocked_offline": 0.0,
+      "a_withdraw_deadline_ms": 1.6,
+      "v_withdraw_deadline_ms": 0.0,
+      "a_withdraw_latency_median_at_0": 1.838,
+      "v_withdraw_latency_median_at_0": 16.803,
+      "v_max_undecided": 0.0,
+      "v_peak_view_change": 0.5318
+    },
+    "f2_LAN-sequenced": {
+      "peak_stall": 0.0,
+      "peak_stall_ci95": [
+        0.0,
+        0.000767730137580694
+      ],
+      "peak_delta_ms": -1.0,
+      "stall_ge_1pct_from": null,
+      "stall_ge_1pct_to": null,
+      "mean_stall_over_grid": 0.0,
+      "max_blocked_offline": 0.0,
+      "a_withdraw_deadline_ms": 1.6,
+      "v_withdraw_deadline_ms": -0.1,
+      "a_withdraw_latency_median_at_0": 2.558,
+      "v_withdraw_latency_median_at_0": "",
+      "v_max_undecided": 0.0,
+      "v_peak_view_change": 0.0
+    },
+    "f2_WAN-colocated": {
+      "peak_stall": 0.2098,
+      "peak_stall_ci95": [
+        0.1987388695435744,
+        0.22130672102827742
+      ],
+      "peak_delta_ms": 120.0,
+      "stall_ge_1pct_from": 100.0,
+      "stall_ge_1pct_to": 140.0,
+      "mean_stall_over_grid": 0.0134,
+      "max_blocked_offline": 0.0,
+      "a_withdraw_deadline_ms": 110.0,
+      "v_withdraw_deadline_ms": 0.0,
+      "a_withdraw_latency_median_at_0": 115.915,
+      "v_withdraw_latency_median_at_0": 652.244,
+      "v_max_undecided": 0.0,
+      "v_peak_view_change": 0.6098
+    },
+    "f2_WAN-split": {
+      "peak_stall": 0.9858,
+      "peak_stall_ci95": [
+        0.9821276330450956,
+        0.988726440353231
+      ],
+      "peak_delta_ms": 120.0,
+      "stall_ge_1pct_from": 70.0,
+      "stall_ge_1pct_to": 170.0,
+      "mean_stall_over_grid": 0.1407,
+      "max_blocked_offline": 0.0,
+      "a_withdraw_deadline_ms": 80.0,
+      "v_withdraw_deadline_ms": 20.0,
+      "a_withdraw_latency_median_at_0": 115.795,
+      "v_withdraw_latency_median_at_0": 660.933,
+      "v_max_undecided": 0.0,
+      "v_peak_view_change": 0.9998
+    },
+    "f2_WAN-payer-near": {
+      "peak_stall": 0.8402,
+      "peak_stall_ci95": [
+        0.8297827016062584,
+        0.8500949348081317
+      ],
+      "peak_delta_ms": 160.0,
+      "stall_ge_1pct_from": 130.0,
+      "stall_ge_1pct_to": 190.0,
+      "mean_stall_over_grid": 0.0725,
+      "max_blocked_offline": 0.0,
+      "a_withdraw_deadline_ms": 140.0,
+      "v_withdraw_deadline_ms": 50.0,
+      "a_withdraw_latency_median_at_0": 7.498,
+      "v_withdraw_latency_median_at_0": 15.685,
+      "v_max_undecided": 0.0,
+      "v_peak_view_change": 0.9984
+    },
+    "f2_WAN-bank-near": {
+      "peak_stall": 0.8016,
+      "peak_stall_ci95": [
+        0.7903162378850938,
+        0.8124206672959177
+      ],
+      "peak_delta_ms": -20.0,
+      "stall_ge_1pct_from": -30.0,
+      "stall_ge_1pct_to": -10.0,
+      "mean_stall_over_grid": 0.0187,
+      "max_blocked_offline": 0.0,
+      "a_withdraw_deadline_ms": -30.0,
+      "v_withdraw_deadline_ms": -30.0,
+      "a_withdraw_latency_median_at_0": "",
+      "v_withdraw_latency_median_at_0": "",
+      "v_max_undecided": 0.0,
+      "v_peak_view_change": 0.9972
+    },
+    "f2_WAN-sequenced": {
+      "peak_stall": 0.0,
+      "peak_stall_ci95": [
+        0.0,
+        0.000767730137580694
+      ],
+      "peak_delta_ms": -40.0,
+      "stall_ge_1pct_from": null,
+      "stall_ge_1pct_to": null,
+      "mean_stall_over_grid": 0.0,
+      "max_blocked_offline": 0.0,
+      "a_withdraw_deadline_ms": 110.0,
+      "v_withdraw_deadline_ms": -10.0,
+      "a_withdraw_latency_median_at_0": 124.515,
+      "v_withdraw_latency_median_at_0": "",
+      "v_max_undecided": 0.0,
+      "v_peak_view_change": 0.0
+    }
+  },
+  "sensitivity": {
+    "f1_LAN_x0.5": {
+      "peak_stall": 0.242,
+      "peak_stall_ci95": [
+        0.22561492377179806,
+        0.25917676592614436
+      ],
+      "peak_delta_ms": 0.9,
+      "stall_ge_1pct_from": 0.7,
+      "stall_ge_1pct_to": 1.2,
+      "mean_stall_over_grid": 0.0162,
+      "max_blocked_offline": 0.0,
+      "a_withdraw_deadline_ms": 0.9,
+      "v_withdraw_deadline_ms": 0.0,
+      "a_withdraw_latency_median_at_0": 1.049,
+      "v_withdraw_latency_median_at_0": 13.809,
+      "v_max_undecided": 0.0,
+      "v_peak_view_change": 0.372
+    },
+    "f1_LAN_x2.0": {
+      "peak_stall": 0.2388,
+      "peak_stall_ci95": [
+        0.22249584194633454,
+        0.2559056671587142
+      ],
+      "peak_delta_ms": 2.4,
+      "stall_ge_1pct_from": 2.1,
+      "stall_ge_1pct_to": 2.6,
+      "mean_stall_over_grid": 0.0156,
+      "max_blocked_offline": 0.0,
+      "a_withdraw_deadline_ms": 2.3,
+      "v_withdraw_deadline_ms": 0.0,
+      "a_withdraw_latency_median_at_0": 2.964,
+      "v_withdraw_latency_median_at_0": 18.45,
+      "v_max_undecided": 0.0,
+      "v_peak_view_change": 0.3816
+    },
+    "f1_WAN-split_x0.5": {
+      "peak_stall": 0.4336,
+      "peak_stall_ci95": [
+        0.41429011755867,
+        0.45311363513878483
+      ],
+      "peak_delta_ms": 100.0,
+      "stall_ge_1pct_from": 70.0,
+      "stall_ge_1pct_to": 130.0,
+      "mean_stall_over_grid": 0.0379,
+      "max_blocked_offline": 0.0,
+      "a_withdraw_deadline_ms": 80.0,
+      "v_withdraw_deadline_ms": 0.0,
+      "a_withdraw_latency_median_at_0": 95.823,
+      "v_withdraw_latency_median_at_0": 591.518,
+      "v_max_undecided": 0.0,
+      "v_peak_view_change": 0.6744
+    },
+    "f1_WAN-split_x2.0": {
+      "peak_stall": 0.4468,
+      "peak_stall_ci95": [
+        0.427407670313638,
+        0.4663555773295035
+      ],
+      "peak_delta_ms": 100.0,
+      "stall_ge_1pct_from": 70.0,
+      "stall_ge_1pct_to": 130.0,
+      "mean_stall_over_grid": 0.039,
+      "max_blocked_offline": 0.0,
+      "a_withdraw_deadline_ms": 80.0,
+      "v_withdraw_deadline_ms": 0.0,
+      "a_withdraw_latency_median_at_0": 96.894,
+      "v_withdraw_latency_median_at_0": 595.444,
+      "v_max_undecided": 0.0,
+      "v_peak_view_change": 0.6712
+    },
+    "f1_WAN-bank-near_x0.5": {
+      "peak_stall": 0.4348,
+      "peak_stall_ci95": [
+        0.41548204609035677,
+        0.45431802432943336
+      ],
+      "peak_delta_ms": -30.0,
+      "stall_ge_1pct_from": -40.0,
+      "stall_ge_1pct_to": -20.0,
+      "mean_stall_over_grid": 0.0117,
+      "max_blocked_offline": 0.0,
+      "a_withdraw_deadline_ms": -40.0,
+      "v_withdraw_deadline_ms": -40.0,
+      "a_withdraw_latency_median_at_0": "",
+      "v_withdraw_latency_median_at_0": "",
+      "v_max_undecided": 0.0,
+      "v_peak_view_change": 0.48
+    },
+    "f1_WAN-bank-near_x2.0": {
+      "peak_stall": 0.4572,
+      "peak_stall_ci95": [
+        0.43775248347300055,
+        0.47677885109704565
+      ],
+      "peak_delta_ms": -30.0,
+      "stall_ge_1pct_from": -40.0,
+      "stall_ge_1pct_to": -20.0,
+      "mean_stall_over_grid": 0.0119,
+      "max_blocked_offline": 0.0,
+      "a_withdraw_deadline_ms": -40.0,
+      "v_withdraw_deadline_ms": -40.0,
+      "a_withdraw_latency_median_at_0": "",
+      "v_withdraw_latency_median_at_0": "",
+      "v_max_undecided": 0.0,
+      "v_peak_view_change": 0.4816
+    },
+    "f2_LAN_x0.5": {
+      "peak_stall": 0.3508,
+      "peak_stall_ci95": [
+        0.33233482803282277,
+        0.3697230018235067
+      ],
+      "peak_delta_ms": 1.0,
+      "stall_ge_1pct_from": 0.9,
+      "stall_ge_1pct_to": 1.2,
+      "mean_stall_over_grid": 0.0188,
+      "max_blocked_offline": 0.0,
+      "a_withdraw_deadline_ms": 1.0,
+      "v_withdraw_deadline_ms": 0.0,
+      "a_withdraw_latency_median_at_0": 1.131,
+      "v_withdraw_latency_median_at_0": 14.509,
+      "v_max_undecided": 0.0,
+      "v_peak_view_change": 0.558
+    },
+    "f2_LAN_x2.0": {
+      "peak_stall": 0.3688,
+      "peak_stall_ci95": [
+        0.3501015403456967,
+        0.38790105534566005
+      ],
+      "peak_delta_ms": 3.0,
+      "stall_ge_1pct_from": 2.8,
+      "stall_ge_1pct_to": 3.2,
+      "mean_stall_over_grid": 0.0183,
+      "max_blocked_offline": 0.0,
+      "a_withdraw_deadline_ms": 2.9,
+      "v_withdraw_deadline_ms": 0.0,
+      "a_withdraw_latency_median_at_0": 3.301,
+      "v_withdraw_latency_median_at_0": 21.518,
+      "v_max_undecided": 0.0,
+      "v_peak_view_change": 0.5244
+    },
+    "f2_WAN-split_x0.5": {
+      "peak_stall": 0.9844,
+      "peak_stall_ci95": [
+        0.9787462154934393,
+        0.98856737175585
+      ],
+      "peak_delta_ms": 120.0,
+      "stall_ge_1pct_from": 60.0,
+      "stall_ge_1pct_to": 170.0,
+      "mean_stall_over_grid": 0.1411,
+      "max_blocked_offline": 0.0,
+      "a_withdraw_deadline_ms": 80.0,
+      "v_withdraw_deadline_ms": 20.0,
+      "a_withdraw_latency_median_at_0": 115.367,
+      "v_withdraw_latency_median_at_0": 659.686,
+      "v_max_undecided": 0.0,
+      "v_peak_view_change": 1.0
+    },
+    "f2_WAN-split_x2.0": {
+      "peak_stall": 0.9884,
+      "peak_stall_ci95": [
+        0.9833900534822628,
+        0.9919112595081434
+      ],
+      "peak_delta_ms": 120.0,
+      "stall_ge_1pct_from": 70.0,
+      "stall_ge_1pct_to": 170.0,
+      "mean_stall_over_grid": 0.1416,
+      "max_blocked_offline": 0.0,
+      "a_withdraw_deadline_ms": 80.0,
+      "v_withdraw_deadline_ms": 20.0,
+      "a_withdraw_latency_median_at_0": 116.924,
+      "v_withdraw_latency_median_at_0": 664.052,
+      "v_max_undecided": 0.0,
+      "v_peak_view_change": 1.0
+    },
+    "f2_WAN-bank-near_x0.5": {
+      "peak_stall": 0.8016,
+      "peak_stall_ci95": [
+        0.7855096417242634,
+        0.8167648791559711
+      ],
+      "peak_delta_ms": -20.0,
+      "stall_ge_1pct_from": -30.0,
+      "stall_ge_1pct_to": -20.0,
+      "mean_stall_over_grid": 0.0185,
+      "max_blocked_offline": 0.0,
+      "a_withdraw_deadline_ms": -30.0,
+      "v_withdraw_deadline_ms": -30.0,
+      "a_withdraw_latency_median_at_0": "",
+      "v_withdraw_latency_median_at_0": "",
+      "v_max_undecided": 0.0,
+      "v_peak_view_change": 0.998
+    },
+    "f2_WAN-bank-near_x2.0": {
+      "peak_stall": 0.86,
+      "peak_stall_ci95": [
+        0.8458449866463529,
+        0.8730503300541923
+      ],
+      "peak_delta_ms": -20.0,
+      "stall_ge_1pct_from": -30.0,
+      "stall_ge_1pct_to": -10.0,
+      "mean_stall_over_grid": 0.0202,
+      "max_blocked_offline": 0.0,
+      "a_withdraw_deadline_ms": -30.0,
+      "v_withdraw_deadline_ms": -30.0,
+      "a_withdraw_latency_median_at_0": "",
+      "v_withdraw_latency_median_at_0": "",
+      "v_max_undecided": 0.0,
+      "v_peak_view_change": 0.998
+    }
+  },
+  "crash": {
+    "f1_LAN": {
+      "peak_stall": 0.0,
+      "peak_stall_ci95": [
+        0.0,
+        0.0015342823603537858
+      ],
+      "peak_delta_ms": -1.0,
+      "stall_ge_1pct_from": null,
+      "stall_ge_1pct_to": null,
+      "mean_stall_over_grid": 0.0,
+      "max_blocked_offline": 0.5544,
+      "a_withdraw_deadline_ms": 1.1,
+      "v_withdraw_deadline_ms": -0.1,
+      "a_withdraw_latency_median_at_0": null,
+      "v_withdraw_latency_median_at_0": null,
+      "v_max_undecided": 0.0,
+      "v_peak_view_change": 0.5104
+    },
+    "f1_WAN-split": {
+      "peak_stall": 0.0,
+      "peak_stall_ci95": [
+        0.0,
+        0.0015342823603537858
+      ],
+      "peak_delta_ms": -40.0,
+      "stall_ge_1pct_from": null,
+      "stall_ge_1pct_to": null,
+      "mean_stall_over_grid": 0.0,
+      "max_blocked_offline": 0.5732,
+      "a_withdraw_deadline_ms": 110.0,
+      "v_withdraw_deadline_ms": 20.0,
+      "a_withdraw_latency_median_at_0": null,
+      "v_withdraw_latency_median_at_0": null,
+      "v_max_undecided": 0.0,
+      "v_peak_view_change": 0.8352
+    },
+    "f2_LAN": {
+      "peak_stall": 0.0,
+      "peak_stall_ci95": [
+        0.0,
+        0.0015342823603537858
+      ],
+      "peak_delta_ms": -1.0,
+      "stall_ge_1pct_from": null,
+      "stall_ge_1pct_to": null,
+      "mean_stall_over_grid": 0.0,
+      "max_blocked_offline": 0.842,
+      "a_withdraw_deadline_ms": 1.4,
+      "v_withdraw_deadline_ms": -0.1,
+      "a_withdraw_latency_median_at_0": null,
+      "v_withdraw_latency_median_at_0": null,
+      "v_max_undecided": 0.0,
+      "v_peak_view_change": 0.6848
+    },
+    "f2_WAN-split": {
+      "peak_stall": 0.0,
+      "peak_stall_ci95": [
+        0.0,
+        0.0015342823603537858
+      ],
+      "peak_delta_ms": -40.0,
+      "stall_ge_1pct_from": null,
+      "stall_ge_1pct_to": null,
+      "mean_stall_over_grid": 0.0,
+      "max_blocked_offline": 0.9588,
+      "a_withdraw_deadline_ms": 80.0,
+      "v_withdraw_deadline_ms": 50.0,
+      "a_withdraw_latency_median_at_0": null,
+      "v_withdraw_latency_median_at_0": null,
+      "v_max_undecided": 0.0,
+      "v_peak_view_change": 0.9992
+    }
+  },
+  "cross_variant": {
+    "f1_LAN_A2.0_V0.5": {
+      "peak_stall": 0.2388,
+      "peak_stall_ci95": [
+        0.22249584194633454,
+        0.2559056671587142
+      ],
+      "peak_delta_ms": 2.4,
+      "stall_ge_1pct_from": 2.1,
+      "stall_ge_1pct_to": 2.6,
+      "mean_stall_over_grid": 0.0156,
+      "max_blocked_offline": 0.0,
+      "a_withdraw_deadline_ms": 2.3,
+      "v_withdraw_deadline_ms": 0.0,
+      "a_withdraw_latency_median_at_0": 2.964,
+      "v_withdraw_latency_median_at_0": 13.809,
+      "v_max_undecided": 0.0,
+      "v_peak_view_change": 0.372
+    },
+    "f1_LAN_A0.5_V2.0": {
+      "peak_stall": 0.242,
+      "peak_stall_ci95": [
+        0.22561492377179806,
+        0.25917676592614436
+      ],
+      "peak_delta_ms": 0.9,
+      "stall_ge_1pct_from": 0.7,
+      "stall_ge_1pct_to": 1.2,
+      "mean_stall_over_grid": 0.0162,
+      "max_blocked_offline": 0.0,
+      "a_withdraw_deadline_ms": 0.9,
+      "v_withdraw_deadline_ms": 0.0,
+      "a_withdraw_latency_median_at_0": 1.049,
+      "v_withdraw_latency_median_at_0": 18.45,
+      "v_max_undecided": 0.0,
+      "v_peak_view_change": 0.3816
+    },
+    "f1_WAN-split_A2.0_V0.5": {
+      "peak_stall": 0.4468,
+      "peak_stall_ci95": [
+        0.427407670313638,
+        0.4663555773295035
+      ],
+      "peak_delta_ms": 100.0,
+      "stall_ge_1pct_from": 70.0,
+      "stall_ge_1pct_to": 130.0,
+      "mean_stall_over_grid": 0.039,
+      "max_blocked_offline": 0.0,
+      "a_withdraw_deadline_ms": 80.0,
+      "v_withdraw_deadline_ms": 0.0,
+      "a_withdraw_latency_median_at_0": 96.894,
+      "v_withdraw_latency_median_at_0": 591.518,
+      "v_max_undecided": 0.0,
+      "v_peak_view_change": 0.6744
+    },
+    "f1_WAN-split_A0.5_V2.0": {
+      "peak_stall": 0.4336,
+      "peak_stall_ci95": [
+        0.41429011755867,
+        0.45311363513878483
+      ],
+      "peak_delta_ms": 100.0,
+      "stall_ge_1pct_from": 70.0,
+      "stall_ge_1pct_to": 130.0,
+      "mean_stall_over_grid": 0.0379,
+      "max_blocked_offline": 0.0,
+      "a_withdraw_deadline_ms": 80.0,
+      "v_withdraw_deadline_ms": 0.0,
+      "a_withdraw_latency_median_at_0": 95.823,
+      "v_withdraw_latency_median_at_0": 595.444,
+      "v_max_undecided": 0.0,
+      "v_peak_view_change": 0.6712
+    },
+    "f1_WAN-bank-near_A2.0_V0.5": {
+      "peak_stall": 0.4572,
+      "peak_stall_ci95": [
+        0.43775248347300055,
+        0.47677885109704565
+      ],
+      "peak_delta_ms": -30.0,
+      "stall_ge_1pct_from": -40.0,
+      "stall_ge_1pct_to": -20.0,
+      "mean_stall_over_grid": 0.0119,
+      "max_blocked_offline": 0.0,
+      "a_withdraw_deadline_ms": -40.0,
+      "v_withdraw_deadline_ms": -40.0,
+      "a_withdraw_latency_median_at_0": "",
+      "v_withdraw_latency_median_at_0": "",
+      "v_max_undecided": 0.0,
+      "v_peak_view_change": 0.48
+    },
+    "f1_WAN-bank-near_A0.5_V2.0": {
+      "peak_stall": 0.4348,
+      "peak_stall_ci95": [
+        0.41548204609035677,
+        0.45431802432943336
+      ],
+      "peak_delta_ms": -30.0,
+      "stall_ge_1pct_from": -40.0,
+      "stall_ge_1pct_to": -20.0,
+      "mean_stall_over_grid": 0.0117,
+      "max_blocked_offline": 0.0,
+      "a_withdraw_deadline_ms": -40.0,
+      "v_withdraw_deadline_ms": -40.0,
+      "a_withdraw_latency_median_at_0": "",
+      "v_withdraw_latency_median_at_0": "",
+      "v_max_undecided": 0.0,
+      "v_peak_view_change": 0.4816
+    },
+    "f2_LAN_A2.0_V0.5": {
+      "peak_stall": 0.3688,
+      "peak_stall_ci95": [
+        0.3501015403456967,
+        0.38790105534566005
+      ],
+      "peak_delta_ms": 3.0,
+      "stall_ge_1pct_from": 2.8,
+      "stall_ge_1pct_to": 3.2,
+      "mean_stall_over_grid": 0.0183,
+      "max_blocked_offline": 0.0,
+      "a_withdraw_deadline_ms": 2.9,
+      "v_withdraw_deadline_ms": 0.0,
+      "a_withdraw_latency_median_at_0": 3.301,
+      "v_withdraw_latency_median_at_0": 14.509,
+      "v_max_undecided": 0.0,
+      "v_peak_view_change": 0.558
+    },
+    "f2_LAN_A0.5_V2.0": {
+      "peak_stall": 0.3508,
+      "peak_stall_ci95": [
+        0.33233482803282277,
+        0.3697230018235067
+      ],
+      "peak_delta_ms": 1.0,
+      "stall_ge_1pct_from": 0.9,
+      "stall_ge_1pct_to": 1.2,
+      "mean_stall_over_grid": 0.0188,
+      "max_blocked_offline": 0.0,
+      "a_withdraw_deadline_ms": 1.0,
+      "v_withdraw_deadline_ms": 0.0,
+      "a_withdraw_latency_median_at_0": 1.131,
+      "v_withdraw_latency_median_at_0": 21.518,
+      "v_max_undecided": 0.0,
+      "v_peak_view_change": 0.5244
+    },
+    "f2_WAN-split_A2.0_V0.5": {
+      "peak_stall": 0.9884,
+      "peak_stall_ci95": [
+        0.9833900534822628,
+        0.9919112595081434
+      ],
+      "peak_delta_ms": 120.0,
+      "stall_ge_1pct_from": 70.0,
+      "stall_ge_1pct_to": 170.0,
+      "mean_stall_over_grid": 0.1416,
+      "max_blocked_offline": 0.0,
+      "a_withdraw_deadline_ms": 80.0,
+      "v_withdraw_deadline_ms": 20.0,
+      "a_withdraw_latency_median_at_0": 116.924,
+      "v_withdraw_latency_median_at_0": 659.686,
+      "v_max_undecided": 0.0,
+      "v_peak_view_change": 1.0
+    },
+    "f2_WAN-split_A0.5_V2.0": {
+      "peak_stall": 0.9844,
+      "peak_stall_ci95": [
+        0.9787462154934393,
+        0.98856737175585
+      ],
+      "peak_delta_ms": 120.0,
+      "stall_ge_1pct_from": 60.0,
+      "stall_ge_1pct_to": 170.0,
+      "mean_stall_over_grid": 0.1411,
+      "max_blocked_offline": 0.0,
+      "a_withdraw_deadline_ms": 80.0,
+      "v_withdraw_deadline_ms": 20.0,
+      "a_withdraw_latency_median_at_0": 115.367,
+      "v_withdraw_latency_median_at_0": 664.052,
+      "v_max_undecided": 0.0,
+      "v_peak_view_change": 1.0
+    },
+    "f2_WAN-bank-near_A2.0_V0.5": {
+      "peak_stall": 0.86,
+      "peak_stall_ci95": [
+        0.8458449866463529,
+        0.8730503300541923
+      ],
+      "peak_delta_ms": -20.0,
+      "stall_ge_1pct_from": -30.0,
+      "stall_ge_1pct_to": -10.0,
+      "mean_stall_over_grid": 0.0202,
+      "max_blocked_offline": 0.0,
+      "a_withdraw_deadline_ms": -30.0,
+      "v_withdraw_deadline_ms": -30.0,
+      "a_withdraw_latency_median_at_0": "",
+      "v_withdraw_latency_median_at_0": "",
+      "v_max_undecided": 0.0,
+      "v_peak_view_change": 0.998
+    },
+    "f2_WAN-bank-near_A0.5_V2.0": {
+      "peak_stall": 0.8016,
+      "peak_stall_ci95": [
+        0.7855096417242634,
+        0.8167648791559711
+      ],
+      "peak_delta_ms": -20.0,
+      "stall_ge_1pct_from": -30.0,
+      "stall_ge_1pct_to": -20.0,
+      "mean_stall_over_grid": 0.0185,
+      "max_blocked_offline": 0.0,
+      "a_withdraw_deadline_ms": -30.0,
+      "v_withdraw_deadline_ms": -30.0,
+      "a_withdraw_latency_median_at_0": "",
+      "v_withdraw_latency_median_at_0": "",
+      "v_max_undecided": 0.0,
+      "v_peak_view_change": 0.998
+    }
+  }
+}

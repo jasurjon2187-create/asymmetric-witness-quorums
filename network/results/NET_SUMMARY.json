@@ -1,0 +1,928 @@
+{
+  "latency": {
+    "LAN_n4": {
+      "T": {
+        "reps": 300,
+        "median_ms": 2.689,
+        "p95_ms": 3.576,
+        "p99_ms": 4.194,
+        "wire_bytes_median": 1792.0,
+        "certificate_bytes_median": 735.0
+      },
+      "V": {
+        "reps": 300,
+        "median_ms": 5.766,
+        "p95_ms": 7.755,
+        "p99_ms": 8.42,
+        "wire_bytes_median": 6900.0,
+        "certificate_bytes_median": 1540.0
+      },
+      "A": {
+        "reps": 300,
+        "median_ms": 2.348,
+        "p95_ms": 3.028,
+        "p99_ms": 3.45,
+        "wire_bytes_median": 1888.0,
+        "certificate_bytes_median": 755.0
+      },
+      "A_EXEC": {
+        "reps": 300,
+        "median_ms": 6.439,
+        "p95_ms": 8.273,
+        "p99_ms": 9.434,
+        "wire_bytes_median": 8032.0,
+        "certificate_bytes_median": 1722.0
+      },
+      "paired_A_minus_V_ms": {
+        "mean": -3.544,
+        "ci95": [
+          -3.636,
+          -3.457
+        ]
+      },
+      "median_ratio_A_over_V": 0.4056,
+      "median_ratio_by_placement": {
+        "0": 0.4073
+      }
+    },
+    "LAN_n7": {
+      "T": {
+        "reps": 300,
+        "median_ms": 4.165,
+        "p95_ms": 5.611,
+        "p99_ms": 7.174,
+        "wire_bytes_median": 3136.0,
+        "certificate_bytes_median": 947.0
+      },
+      "V": {
+        "reps": 300,
+        "median_ms": 10.222,
+        "p95_ms": 13.304,
+        "p99_ms": 14.814,
+        "wire_bytes_median": 13643.0,
+        "certificate_bytes_median": 1988.0
+      },
+      "A": {
+        "reps": 300,
+        "median_ms": 3.689,
+        "p95_ms": 4.903,
+        "p99_ms": 5.734,
+        "wire_bytes_median": 3304.0,
+        "certificate_bytes_median": 979.0
+      },
+      "A_EXEC": {
+        "reps": 300,
+        "median_ms": 11.424,
+        "p95_ms": 14.517,
+        "p99_ms": 16.498,
+        "wire_bytes_median": 15624.0,
+        "certificate_bytes_median": 2170.0
+      },
+      "paired_A_minus_V_ms": {
+        "mean": -6.679,
+        "ci95": [
+          -6.844,
+          -6.519
+        ]
+      },
+      "median_ratio_A_over_V": 0.3593,
+      "median_ratio_by_placement": {
+        "0": 0.3609
+      }
+    },
+    "LAN_n10": {
+      "T": {
+        "reps": 300,
+        "median_ms": 5.957,
+        "p95_ms": 7.886,
+        "p99_ms": 9.501,
+        "wire_bytes_median": 4480.0,
+        "certificate_bytes_median": 1159.0
+      },
+      "V": {
+        "reps": 300,
+        "median_ms": 16.027,
+        "p95_ms": 20.567,
+        "p99_ms": 22.557,
+        "wire_bytes_median": 21730.0,
+        "certificate_bytes_median": 2436.0
+      },
+      "A": {
+        "reps": 300,
+        "median_ms": 4.965,
+        "p95_ms": 6.924,
+        "p99_ms": 8.427,
+        "wire_bytes_median": 4720.0,
+        "certificate_bytes_median": 1203.0
+      },
+      "A_EXEC": {
+        "reps": 300,
+        "median_ms": 17.394,
+        "p95_ms": 22.128,
+        "p99_ms": 24.163,
+        "wire_bytes_median": 24560.0,
+        "certificate_bytes_median": 2618.0
+      },
+      "paired_A_minus_V_ms": {
+        "mean": -11.153,
+        "ci95": [
+          -11.404,
+          -10.924
+        ]
+      },
+      "median_ratio_A_over_V": 0.3139,
+      "median_ratio_by_placement": {
+        "0": 0.3098
+      }
+    },
+    "LAN_n13": {
+      "T": {
+        "reps": 300,
+        "median_ms": 7.517,
+        "p95_ms": 9.809,
+        "p99_ms": 10.923,
+        "wire_bytes_median": 5824.0,
+        "certificate_bytes_median": 1372.0
+      },
+      "V": {
+        "reps": 300,
+        "median_ms": 23.029,
+        "p95_ms": 29.003,
+        "p99_ms": 35.123,
+        "wire_bytes_median": 31174.0,
+        "certificate_bytes_median": 2887.0
+      },
+      "A": {
+        "reps": 300,
+        "median_ms": 6.534,
+        "p95_ms": 8.704,
+        "p99_ms": 9.655,
+        "wire_bytes_median": 6136.0,
+        "certificate_bytes_median": 1428.0
+      },
+      "A_EXEC": {
+        "reps": 300,
+        "median_ms": 24.386,
+        "p95_ms": 30.3,
+        "p99_ms": 36.343,
+        "wire_bytes_median": 34866.0,
+        "certificate_bytes_median": 3069.0
+      },
+      "paired_A_minus_V_ms": {
+        "mean": -16.817,
+        "ci95": [
+          -17.162,
+          -16.483
+        ]
+      },
+      "median_ratio_A_over_V": 0.2829,
+      "median_ratio_by_placement": {
+        "0": 0.2837
+      }
+    },
+    "LAN_n16": {
+      "T": {
+        "reps": 300,
+        "median_ms": 8.799,
+        "p95_ms": 11.5,
+        "p99_ms": 13.525,
+        "wire_bytes_median": 7168.0,
+        "certificate_bytes_median": 1586.0
+      },
+      "V": {
+        "reps": 300,
+        "median_ms": 28.597,
+        "p95_ms": 36.169,
+        "p99_ms": 41.224,
+        "wire_bytes_median": 41968.0,
+        "certificate_bytes_median": 3339.0
+      },
+      "A": {
+        "reps": 300,
+        "median_ms": 7.597,
+        "p95_ms": 10.131,
+        "p99_ms": 11.944,
+        "wire_bytes_median": 7552.0,
+        "certificate_bytes_median": 1654.0
+      },
+      "A_EXEC": {
+        "reps": 300,
+        "median_ms": 30.336,
+        "p95_ms": 38.149,
+        "p99_ms": 45.426,
+        "wire_bytes_median": 46512.0,
+        "certificate_bytes_median": 3521.0
+      },
+      "paired_A_minus_V_ms": {
+        "mean": -21.512,
+        "ci95": [
+          -21.926,
+          -21.127
+        ]
+      },
+      "median_ratio_A_over_V": 0.2665,
+      "median_ratio_by_placement": {
+        "0": 0.2657
+      }
+    },
+    "REGIONAL_n4": {
+      "T": {
+        "reps": 150,
+        "median_ms": 16.658,
+        "p95_ms": 21.581,
+        "p99_ms": 23.984,
+        "wire_bytes_median": 1800.0,
+        "certificate_bytes_median": 739.0
+      },
+      "V": {
+        "reps": 150,
+        "median_ms": 34.682,
+        "p95_ms": 42.806,
+        "p99_ms": 44.886,
+        "wire_bytes_median": 6980.0,
+        "certificate_bytes_median": 1548.0
+      },
+      "A": {
+        "reps": 150,
+        "median_ms": 16.738,
+        "p95_ms": 21.531,
+        "p99_ms": 22.312,
+        "wire_bytes_median": 1920.0,
+        "certificate_bytes_median": 759.0
+      },
+      "A_EXEC": {
+        "reps": 150,
+        "median_ms": 35.011,
+        "p95_ms": 42.843,
+        "p99_ms": 44.42,
+        "wire_bytes_median": 8112.0,
+        "certificate_bytes_median": 1730.0
+      },
+      "paired_A_minus_V_ms": {
+        "mean": -16.69,
+        "ci95": [
+          -17.452,
+          -15.968
+        ]
+      },
+      "median_ratio_A_over_V": 0.4822,
+      "median_ratio_by_placement": {
+        "0": 0.4818,
+        "1": 0.4792,
+        "2": 0.4905
+      }
+    },
+    "REGIONAL_n7": {
+      "T": {
+        "reps": 150,
+        "median_ms": 19.096,
+        "p95_ms": 21.967,
+        "p99_ms": 23.431,
+        "wire_bytes_median": 3150.0,
+        "certificate_bytes_median": 951.0
+      },
+      "V": {
+        "reps": 150,
+        "median_ms": 39.24,
+        "p95_ms": 43.398,
+        "p99_ms": 44.265,
+        "wire_bytes_median": 13783.0,
+        "certificate_bytes_median": 1996.0
+      },
+      "A": {
+        "reps": 150,
+        "median_ms": 18.81,
+        "p95_ms": 21.223,
+        "p99_ms": 22.038,
+        "wire_bytes_median": 3360.0,
+        "certificate_bytes_median": 983.0
+      },
+      "A_EXEC": {
+        "reps": 150,
+        "median_ms": 40.294,
+        "p95_ms": 45.142,
+        "p99_ms": 46.262,
+        "wire_bytes_median": 15764.0,
+        "certificate_bytes_median": 2178.0
+      },
+      "paired_A_minus_V_ms": {
+        "mean": -20.575,
+        "ci95": [
+          -21.019,
+          -20.134
+        ]
+      },
+      "median_ratio_A_over_V": 0.4788,
+      "median_ratio_by_placement": {
+        "0": 0.4775,
+        "1": 0.483,
+        "2": 0.467
+      }
+    },
+    "REGIONAL_n10": {
+      "T": {
+        "reps": 150,
+        "median_ms": 18.764,
+        "p95_ms": 21.845,
+        "p99_ms": 22.722,
+        "wire_bytes_median": 4500.0,
+        "certificate_bytes_median": 1163.0
+      },
+      "V": {
+        "reps": 150,
+        "median_ms": 40.234,
+        "p95_ms": 46.541,
+        "p99_ms": 47.741,
+        "wire_bytes_median": 21930.0,
+        "certificate_bytes_median": 2444.0
+      },
+      "A": {
+        "reps": 150,
+        "median_ms": 18.427,
+        "p95_ms": 21.467,
+        "p99_ms": 22.835,
+        "wire_bytes_median": 4800.0,
+        "certificate_bytes_median": 1207.0
+      },
+      "A_EXEC": {
+        "reps": 150,
+        "median_ms": 41.197,
+        "p95_ms": 46.237,
+        "p99_ms": 48.085,
+        "wire_bytes_median": 24760.0,
+        "certificate_bytes_median": 2626.0
+      },
+      "paired_A_minus_V_ms": {
+        "mean": -21.053,
+        "ci95": [
+          -21.632,
+          -20.482
+        ]
+      },
+      "median_ratio_A_over_V": 0.4522,
+      "median_ratio_by_placement": {
+        "0": 0.4664,
+        "1": 0.4567,
+        "2": 0.4284
+      }
+    },
+    "REGIONAL_n13": {
+      "T": {
+        "reps": 150,
+        "median_ms": 17.96,
+        "p95_ms": 21.742,
+        "p99_ms": 22.502,
+        "wire_bytes_median": 5850.0,
+        "certificate_bytes_median": 1375.0
+      },
+      "V": {
+        "reps": 150,
+        "median_ms": 43.798,
+        "p95_ms": 49.751,
+        "p99_ms": 53.029,
+        "wire_bytes_median": 31421.0,
+        "certificate_bytes_median": 2892.0
+      },
+      "A": {
+        "reps": 150,
+        "median_ms": 17.833,
+        "p95_ms": 21.147,
+        "p99_ms": 23.202,
+        "wire_bytes_median": 6240.0,
+        "certificate_bytes_median": 1431.0
+      },
+      "A_EXEC": {
+        "reps": 150,
+        "median_ms": 44.414,
+        "p95_ms": 52.535,
+        "p99_ms": 56.011,
+        "wire_bytes_median": 35100.0,
+        "certificate_bytes_median": 3074.0
+      },
+      "paired_A_minus_V_ms": {
+        "mean": -26.341,
+        "ci95": [
+          -26.834,
+          -25.863
+        ]
+      },
+      "median_ratio_A_over_V": 0.3995,
+      "median_ratio_by_placement": {
+        "0": 0.4157,
+        "1": 0.4172,
+        "2": 0.3728
+      }
+    },
+    "REGIONAL_n16": {
+      "T": {
+        "reps": 150,
+        "median_ms": 20.372,
+        "p95_ms": 23.599,
+        "p99_ms": 24.317,
+        "wire_bytes_median": 7200.0,
+        "certificate_bytes_median": 1588.0
+      },
+      "V": {
+        "reps": 150,
+        "median_ms": 51.505,
+        "p95_ms": 60.938,
+        "p99_ms": 63.993,
+        "wire_bytes_median": 42272.0,
+        "certificate_bytes_median": 3342.0
+      },
+      "A": {
+        "reps": 150,
+        "median_ms": 19.907,
+        "p95_ms": 23.026,
+        "p99_ms": 25.296,
+        "wire_bytes_median": 7680.0,
+        "certificate_bytes_median": 1656.0
+      },
+      "A_EXEC": {
+        "reps": 150,
+        "median_ms": 53.613,
+        "p95_ms": 63.498,
+        "p99_ms": 67.732,
+        "wire_bytes_median": 46800.0,
+        "certificate_bytes_median": 3524.0
+      },
+      "paired_A_minus_V_ms": {
+        "mean": -32.274,
+        "ci95": [
+          -32.94,
+          -31.639
+        ]
+      },
+      "median_ratio_A_over_V": 0.385,
+      "median_ratio_by_placement": {
+        "0": 0.3818,
+        "1": 0.3804,
+        "2": 0.3896
+      }
+    },
+    "WAN_n4": {
+      "T": {
+        "reps": 60,
+        "median_ms": 88.395,
+        "p95_ms": 110.972,
+        "p99_ms": null,
+        "wire_bytes_median": 1778.0,
+        "certificate_bytes_median": 733.5
+      },
+      "V": {
+        "reps": 60,
+        "median_ms": 182.2,
+        "p95_ms": 214.786,
+        "p99_ms": null,
+        "wire_bytes_median": 6862.0,
+        "certificate_bytes_median": 1537.0
+      },
+      "A": {
+        "reps": 60,
+        "median_ms": 88.272,
+        "p95_ms": 113.324,
+        "p99_ms": null,
+        "wire_bytes_median": 1872.0,
+        "certificate_bytes_median": 753.5
+      },
+      "A_EXEC": {
+        "reps": 60,
+        "median_ms": 185.282,
+        "p95_ms": 215.92,
+        "p99_ms": null,
+        "wire_bytes_median": 7994.0,
+        "certificate_bytes_median": 1719.0
+      },
+      "paired_A_minus_V_ms": {
+        "mean": -88.379,
+        "ci95": [
+          -93.004,
+          -83.943
+        ]
+      },
+      "median_ratio_A_over_V": 0.4941,
+      "median_ratio_by_placement": {
+        "0": 0.5055,
+        "1": 0.5047,
+        "2": 0.4878
+      }
+    },
+    "WAN_n7": {
+      "T": {
+        "reps": 60,
+        "median_ms": 109.793,
+        "p95_ms": 132.208,
+        "p99_ms": null,
+        "wire_bytes_median": 3111.5,
+        "certificate_bytes_median": 945.5
+      },
+      "V": {
+        "reps": 60,
+        "median_ms": 227.978,
+        "p95_ms": 255.046,
+        "p99_ms": null,
+        "wire_bytes_median": 13576.5,
+        "certificate_bytes_median": 1985.0
+      },
+      "A": {
+        "reps": 60,
+        "median_ms": 113.905,
+        "p95_ms": 136.934,
+        "p99_ms": null,
+        "wire_bytes_median": 3276.0,
+        "certificate_bytes_median": 977.5
+      },
+      "A_EXEC": {
+        "reps": 60,
+        "median_ms": 227.422,
+        "p95_ms": 254.674,
+        "p99_ms": null,
+        "wire_bytes_median": 15557.5,
+        "certificate_bytes_median": 2167.0
+      },
+      "paired_A_minus_V_ms": {
+        "mean": -109.058,
+        "ci95": [
+          -113.638,
+          -104.606
+        ]
+      },
+      "median_ratio_A_over_V": 0.5026,
+      "median_ratio_by_placement": {
+        "0": 0.5105,
+        "1": 0.4949,
+        "2": 0.5068
+      }
+    },
+    "WAN_n10": {
+      "T": {
+        "reps": 60,
+        "median_ms": 113.941,
+        "p95_ms": 129.144,
+        "p99_ms": null,
+        "wire_bytes_median": 4445.0,
+        "certificate_bytes_median": 1157.5
+      },
+      "V": {
+        "reps": 60,
+        "median_ms": 232.226,
+        "p95_ms": 252.362,
+        "p99_ms": null,
+        "wire_bytes_median": 21635.0,
+        "certificate_bytes_median": 2433.0
+      },
+      "A": {
+        "reps": 60,
+        "median_ms": 118.256,
+        "p95_ms": 137.368,
+        "p99_ms": null,
+        "wire_bytes_median": 4680.0,
+        "certificate_bytes_median": 1201.5
+      },
+      "A_EXEC": {
+        "reps": 60,
+        "median_ms": 238.811,
+        "p95_ms": 260.592,
+        "p99_ms": null,
+        "wire_bytes_median": 24465.0,
+        "certificate_bytes_median": 2615.0
+      },
+      "paired_A_minus_V_ms": {
+        "mean": -110.301,
+        "ci95": [
+          -114.949,
+          -105.632
+        ]
+      },
+      "median_ratio_A_over_V": 0.4926,
+      "median_ratio_by_placement": {
+        "0": 0.5096,
+        "1": 0.4721,
+        "2": 0.4953
+      }
+    },
+    "WAN_n13": {
+      "T": {
+        "reps": 60,
+        "median_ms": 114.327,
+        "p95_ms": 147.539,
+        "p99_ms": null,
+        "wire_bytes_median": 5778.5,
+        "certificate_bytes_median": 1370.0
+      },
+      "V": {
+        "reps": 60,
+        "median_ms": 229.982,
+        "p95_ms": 288.519,
+        "p99_ms": null,
+        "wire_bytes_median": 31044.0,
+        "certificate_bytes_median": 2882.0
+      },
+      "A": {
+        "reps": 60,
+        "median_ms": 112.203,
+        "p95_ms": 146.047,
+        "p99_ms": null,
+        "wire_bytes_median": 6084.0,
+        "certificate_bytes_median": 1426.0
+      },
+      "A_EXEC": {
+        "reps": 60,
+        "median_ms": 225.641,
+        "p95_ms": 289.019,
+        "p99_ms": null,
+        "wire_bytes_median": 34723.0,
+        "certificate_bytes_median": 3064.0
+      },
+      "paired_A_minus_V_ms": {
+        "mean": -113.196,
+        "ci95": [
+          -119.662,
+          -106.777
+        ]
+      },
+      "median_ratio_A_over_V": 0.4981,
+      "median_ratio_by_placement": {
+        "0": 0.5005,
+        "1": 0.4975,
+        "2": 0.4879
+      }
+    },
+    "WAN_n16": {
+      "T": {
+        "reps": 60,
+        "median_ms": 104.761,
+        "p95_ms": 144.022,
+        "p99_ms": null,
+        "wire_bytes_median": 7112.0,
+        "certificate_bytes_median": 1583.0
+      },
+      "V": {
+        "reps": 60,
+        "median_ms": 208.737,
+        "p95_ms": 270.834,
+        "p99_ms": null,
+        "wire_bytes_median": 41800.0,
+        "certificate_bytes_median": 3331.0
+      },
+      "A": {
+        "reps": 60,
+        "median_ms": 107.355,
+        "p95_ms": 142.024,
+        "p99_ms": null,
+        "wire_bytes_median": 7488.0,
+        "certificate_bytes_median": 1650.5
+      },
+      "A_EXEC": {
+        "reps": 60,
+        "median_ms": 207.169,
+        "p95_ms": 274.366,
+        "p99_ms": null,
+        "wire_bytes_median": 46328.0,
+        "certificate_bytes_median": 3513.5
+      },
+      "paired_A_minus_V_ms": {
+        "mean": -109.624,
+        "ci95": [
+          -114.902,
+          -104.445
+        ]
+      },
+      "median_ratio_A_over_V": 0.5025,
+      "median_ratio_by_placement": {
+        "0": 0.502,
+        "1": 0.5041,
+        "2": 0.5111
+      }
+    }
+  },
+  "throughput": [
+    {
+      "n": 4,
+      "method": "A",
+      "concurrency": 1,
+      "runs": 5,
+      "per_second_mean": 353.73,
+      "per_second_ci95": [
+        320.39,
+        387.07
+      ],
+      "latency_median_ms_mean": 2.53
+    },
+    {
+      "n": 4,
+      "method": "A",
+      "concurrency": 4,
+      "runs": 5,
+      "per_second_mean": 460.56,
+      "per_second_ci95": [
+        435.14,
+        485.97
+      ],
+      "latency_median_ms_mean": 7.988
+    },
+    {
+      "n": 4,
+      "method": "A",
+      "concurrency": 16,
+      "runs": 5,
+      "per_second_mean": 535.02,
+      "per_second_ci95": [
+        504.36,
+        565.68
+      ],
+      "latency_median_ms_mean": 29.424
+    },
+    {
+      "n": 4,
+      "method": "T",
+      "concurrency": 1,
+      "runs": 5,
+      "per_second_mean": 323.88,
+      "per_second_ci95": [
+        296.06,
+        351.7
+      ],
+      "latency_median_ms_mean": 2.797
+    },
+    {
+      "n": 4,
+      "method": "T",
+      "concurrency": 4,
+      "runs": 5,
+      "per_second_mean": 503.53,
+      "per_second_ci95": [
+        478.36,
+        528.7
+      ],
+      "latency_median_ms_mean": 7.501
+    },
+    {
+      "n": 4,
+      "method": "T",
+      "concurrency": 16,
+      "runs": 5,
+      "per_second_mean": 557.18,
+      "per_second_ci95": [
+        541.66,
+        572.7
+      ],
+      "latency_median_ms_mean": 27.235
+    },
+    {
+      "n": 4,
+      "method": "V",
+      "concurrency": 1,
+      "runs": 5,
+      "per_second_mean": 157.7,
+      "per_second_ci95": [
+        151.74,
+        163.67
+      ],
+      "latency_median_ms_mean": 5.968
+    },
+    {
+      "n": 4,
+      "method": "V",
+      "concurrency": 4,
+      "runs": 5,
+      "per_second_mean": 210.93,
+      "per_second_ci95": [
+        199.37,
+        222.48
+      ],
+      "latency_median_ms_mean": 17.774
+    },
+    {
+      "n": 4,
+      "method": "V",
+      "concurrency": 16,
+      "runs": 5,
+      "per_second_mean": 226.38,
+      "per_second_ci95": [
+        216.3,
+        236.45
+      ],
+      "latency_median_ms_mean": 64.797
+    },
+    {
+      "n": 7,
+      "method": "A",
+      "concurrency": 1,
+      "runs": 5,
+      "per_second_mean": 243.77,
+      "per_second_ci95": [
+        236.63,
+        250.91
+      ],
+      "latency_median_ms_mean": 3.853
+    },
+    {
+      "n": 7,
+      "method": "A",
+      "concurrency": 4,
+      "runs": 5,
+      "per_second_mean": 323.51,
+      "per_second_ci95": [
+        296.64,
+        350.38
+      ],
+      "latency_median_ms_mean": 11.104
+    },
+    {
+      "n": 7,
+      "method": "A",
+      "concurrency": 16,
+      "runs": 5,
+      "per_second_mean": 409.22,
+      "per_second_ci95": [
+        395.87,
+        422.56
+      ],
+      "latency_median_ms_mean": 37.941
+    },
+    {
+      "n": 7,
+      "method": "T",
+      "concurrency": 1,
+      "runs": 5,
+      "per_second_mean": 225.47,
+      "per_second_ci95": [
+        212.4,
+        238.54
+      ],
+      "latency_median_ms_mean": 4.162
+    },
+    {
+      "n": 7,
+      "method": "T",
+      "concurrency": 4,
+      "runs": 5,
+      "per_second_mean": 285.2,
+      "per_second_ci95": [
+        269.39,
+        301.01
+      ],
+      "latency_median_ms_mean": 13.533
+    },
+    {
+      "n": 7,
+      "method": "T",
+      "concurrency": 16,
+      "runs": 5,
+      "per_second_mean": 313.26,
+      "per_second_ci95": [
+        285.77,
+        340.74
+      ],
+      "latency_median_ms_mean": 49.404
+    },
+    {
+      "n": 7,
+      "method": "V",
+      "concurrency": 1,
+      "runs": 5,
+      "per_second_mean": 90.36,
+      "per_second_ci95": [
+        88.05,
+        92.67
+      ],
+      "latency_median_ms_mean": 10.617
+    },
+    {
+      "n": 7,
+      "method": "V",
+      "concurrency": 4,
+      "runs": 5,
+      "per_second_mean": 112.38,
+      "per_second_ci95": [
+        105.83,
+        118.93
+      ],
+      "latency_median_ms_mean": 33.095
+    },
+    {
+      "n": 7,
+      "method": "V",
+      "concurrency": 16,
+      "runs": 5,
+      "per_second_mean": 127.31,
+      "per_second_ci95": [
+        123.24,
+        131.39
+      ],
+      "latency_median_ms_mean": 117.358
+    }
+  ],
+  "status_counts": {
+    "OK": 10200
+  },
+  "replies_cancelled_after_drain": 0,
+  "environment": {
+    "python": "3.13.18",
+    "sqlite": "3.53.1",
+    "cryptography": "50.0.1",
+    "cpus": 2,
+    "platform": "Linux-6.18.44-fc-v338-x86_64-with-glibc2.39"
+  }
+}

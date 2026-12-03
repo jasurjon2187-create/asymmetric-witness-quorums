@@ -1,0 +1,63 @@
+{
+  "f1": {
+    "e1_attacks": 18,
+    "e1_both_certificates": 18,
+    "e1_min_culprits": 2,
+    "e1_culprits_equal_intersection": 18,
+    "e1_honest_accused": 0,
+    "e1_records_verified": 18,
+    "e2_cases": 12,
+    "e2_both_certificates": 12,
+    "e2_victim_identified": 12,
+    "e2_exact": 12,
+    "e3_framing_attempts": 64,
+    "e3_fence_valid": 0,
+    "e3_records": 0,
+    "e3_honest_accused": 0,
+    "e3_strict_no_valid_conflict": 64,
+    "e3_pair_records": 48,
+    "e3_pair_honest_accused": 0,
+    "e4_mutations": 22,
+    "e4_accepted": 0,
+    "e5": {
+      "f": 1,
+      "first": "RECORDED",
+      "second": "EQUIVOCATION",
+      "culprits": [
+        0,
+        1
+      ]
+    }
+  },
+  "f2": {
+    "e1_attacks": 385,
+    "e1_both_certificates": 385,
+    "e1_min_culprits": 3,
+    "e1_culprits_equal_intersection": 385,
+    "e1_honest_accused": 0,
+    "e1_records_verified": 385,
+    "e2_cases": 105,
+    "e2_both_certificates": 105,
+    "e2_victim_identified": 105,
+    "e2_exact": 105,
+    "e3_framing_attempts": 64,
+    "e3_fence_valid": 0,
+    "e3_records": 0,
+    "e3_honest_accused": 0,
+    "e3_strict_no_valid_conflict": 64,
+    "e3_pair_records": 92,
+    "e3_pair_honest_accused": 0,
+    "e4_mutations": 33,
+    "e4_accepted": 0,
+    "e5": {
+      "f": 2,
+      "first": "RECORDED",
+      "second": "EQUIVOCATION",
+      "culprits": [
+        0,
+        1,
+        2
+      ]
+    }
+  }
+}

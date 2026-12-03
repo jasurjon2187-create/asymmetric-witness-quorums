@@ -1,0 +1,31 @@
+{
+  "validated": true,
+  "cases": 1216,
+  "timings": 480,
+  "fuzz_trials": 512,
+  "locked_subset_checks": 25,
+  "paired_timing": [
+    {
+      "n": 4,
+      "f": 1,
+      "pairs": 120,
+      "mean_extra_ms": 2.3394,
+      "bootstrap95_ms": [
+        2.3064,
+        2.3758
+      ],
+      "note": "single-process repeated timings, different liveness guarantees"
+    },
+    {
+      "n": 7,
+      "f": 2,
+      "pairs": 120,
+      "mean_extra_ms": 5.2798,
+      "bootstrap95_ms": [
+        5.1976,
+        5.3676
+      ],
+      "note": "single-process repeated timings, different liveness guarantees"
+    }
+  ]
+}

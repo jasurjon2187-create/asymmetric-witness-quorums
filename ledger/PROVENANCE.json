@@ -1,0 +1,24 @@
+{
+  "project": "BANK-HIMOYA",
+  "stage": "XXXIII",
+  "study_date": "2026-11-06",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "sqlite": "3.46.1",
+  "cryptography": "46.0.4",
+  "matplotlib": "3.10.8",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "mode": "single process synthetic Ed25519 / SQLite, hard crashes POSIX fork child",
+  "previous_source": "XXXII archive preserved unmodified in prior_reference/xxxii_core_unmodified.py",
+  "scope": [
+    "local SQLite transactions",
+    "public Ed25519 verification",
+    "no real banking",
+    "no external settlement",
+    "no WAN"
+  ],
+  "new_units": 40,
+  "design": "same identical public-key certified terminal events applied in NONE/FULL/REF ledger modes",
+  "seeds": 8,
+  "paired_repetitions_per_method_per_config": 120,
+  "measurement_note": "sample absolute timing varies with execution environment"
+}

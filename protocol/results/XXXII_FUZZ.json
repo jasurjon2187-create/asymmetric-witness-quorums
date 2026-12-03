@@ -1,0 +1,61 @@
+{
+  "trials": 512,
+  "within_fault_conflicts": 0,
+  "types": {
+    "f1_b0_commitfirst": 57,
+    "f2_b0_commitfirst": 44,
+    "f1_b0_revokefirst": 60,
+    "f2_b0_revokefirst": 40,
+    "f2_b2_commitfirst": 48,
+    "f1_b1_revokefirst": 68,
+    "f2_b2_revokefirst": 42,
+    "f2_b1_revokefirst": 46,
+    "f2_b1_commitfirst": 36,
+    "f1_b1_commitfirst": 71
+  },
+  "beyond_fault_counterexamples": [
+    {
+      "f": 1,
+      "bad_count": 2,
+      "dual_certificates": true,
+      "commit_signers": [
+        0,
+        1,
+        2
+      ],
+      "revoke_signers": [
+        0,
+        1,
+        3
+      ],
+      "malicious_overlap": [
+        0,
+        1
+      ]
+    },
+    {
+      "f": 2,
+      "bad_count": 3,
+      "dual_certificates": true,
+      "commit_signers": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "revoke_signers": [
+        0,
+        1,
+        2,
+        5,
+        6
+      ],
+      "malicious_overlap": [
+        0,
+        1,
+        2
+      ]
+    }
+  ]
+}

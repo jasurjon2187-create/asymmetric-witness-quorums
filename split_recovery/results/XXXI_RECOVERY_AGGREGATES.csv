@@ -1,0 +1,5 @@
+f,n,q,offline,cases,recovered,baseline_terminal_recovered,compact_bytes_median,full_history_bytes_median,savings_pct_median,cert_bytes_median,auditor_bundle_median
+1,4,3,0,48,48,0,547.0,1291.0,57.6297,1514.0,2087.0
+1,4,3,1,48,48,0,547.0,1291.0,57.6297,1514.0,2087.0
+2,7,5,0,560,560,0,827.0,2053.0,59.7175,1962.0,2815.0
+2,7,5,2,560,560,0,827.0,2053.0,59.7175,1962.0,2815.0

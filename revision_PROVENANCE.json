@@ -1,0 +1,16 @@
+{
+  "stage": "revision-2",
+  "date": "2026-11-10",
+  "synthetic": true,
+  "real_bank_data": false,
+  "python": "3.13.18",
+  "sqlite": "3.53.1",
+  "cryptography": "50.0.1",
+  "cpus": 2,
+  "platform": "Linux-6.18.44-fc-v310-x86_64-with-glibc2.39",
+  "notes": [
+    "network delays are injected at the collector (log-normal around per-witness base delays)",
+    "all witnesses of the networked prototype run on one host",
+    "race simulation uses abstract witness rules cross-validated against the implementation"
+  ]
+}

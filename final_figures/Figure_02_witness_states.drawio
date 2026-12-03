@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" compressed="false">
+  <diagram id="figure" name="Local voting states of an honest witness">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="1000" pageHeight="352" math="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="initial" parent="1" vertex="1" style="html=1;whiteSpace=wrap;verticalAlign=middle;align=center;fontFamily=Arial;fillColor=#F4F7FA;strokeColor=#BCC9D4;rounded=1;arcSize=10;strokeWidth=1.7;" value="&lt;div style=&quot;font-size:21px;font-weight:700;color:#223245&quot;&gt;No vote&lt;/div&gt;">
+          <mxGeometry x="17" y="111" width="160" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="prepared" parent="1" vertex="1" style="html=1;whiteSpace=wrap;verticalAlign=middle;align=center;fontFamily=Arial;fillColor=white;strokeColor=#176394;rounded=1;arcSize=10;strokeWidth=1.7;" value="&lt;div style=&quot;font-size:21px;font-weight:700;color:#223245&quot;&gt;PREPARE stored&lt;/div&gt;&lt;div style=&quot;font-size:20px;font-weight:400;color:#223245&quot;&gt;Provisional state&lt;/div&gt;">
+          <mxGeometry x="318" y="111" width="211" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="finalized" parent="1" vertex="1" style="html=1;whiteSpace=wrap;verticalAlign=middle;align=center;fontFamily=Arial;fillColor=#EAF4FA;strokeColor=#176394;rounded=1;arcSize=10;strokeWidth=1.7;" value="&lt;div style=&quot;font-size:21px;font-weight:700;color:#223245&quot;&gt;FINAL stored&lt;/div&gt;&lt;div style=&quot;font-size:20px;font-weight:400;color:#223245&quot;&gt;Refuse FENCE&lt;/div&gt;">
+          <mxGeometry x="744" y="51" width="240" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="fenced" parent="1" vertex="1" style="html=1;whiteSpace=wrap;verticalAlign=middle;align=center;fontFamily=Arial;fillColor=#FCF1E7;strokeColor=#A64F1B;rounded=1;arcSize=10;strokeWidth=1.7;" value="&lt;div style=&quot;font-size:21px;font-weight:700;color:#223245&quot;&gt;FENCE stored&lt;/div&gt;&lt;div style=&quot;font-size:20px;font-weight:400;color:#223245&quot;&gt;Refuse PREPARE&lt;/div&gt;&lt;div style=&quot;font-size:20px;font-weight:400;color:#223245&quot;&gt;and FINAL&lt;/div&gt;">
+          <mxGeometry x="744" y="222" width="240" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="durable" parent="1" vertex="1" style="html=1;whiteSpace=wrap;verticalAlign=middle;align=center;fontFamily=Arial;fillColor=none;strokeColor=none;rounded=1;arcSize=10;strokeWidth=1.7;" value="&lt;div style=&quot;font-size:20px;font-weight:700;color:#223245&quot;&gt;Durable terminal states&lt;/div&gt;">
+          <mxGeometry x="735" y="7" width="258" height="37" as="geometry" />
+        </mxCell>
+        <mxCell style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#176394;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" id="edge1" parent="1" edge="1" source="initial" target="prepared">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="approval" parent="1" vertex="1" style="html=1;whiteSpace=wrap;verticalAlign=middle;align=center;fontFamily=Arial;fillColor=none;strokeColor=none;rounded=1;arcSize=10;strokeWidth=1.7;" value="&lt;div style=&quot;font-size:16px;font-weight:400;color:#435669&quot;&gt;Payer approval&lt;/div&gt;&lt;div style=&quot;font-size:15px;font-weight:400;color:#435669&quot;&gt;and bank request&lt;/div&gt;">
+          <mxGeometry x="175" y="82" width="144" height="55" as="geometry" />
+        </mxCell>
+        <mxCell style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#176394;exitX=1;exitY=0.28;entryX=0;entryY=0.5;" id="edge2" parent="1" edge="1" source="prepared" target="finalized">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="581" y="130.32" />
+              <mxPoint x="640" y="93" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="requirements" parent="1" vertex="1" style="html=1;whiteSpace=wrap;verticalAlign=middle;align=center;fontFamily=Arial;fillColor=none;strokeColor=none;rounded=1;arcSize=10;strokeWidth=1.7;" value="&lt;div style=&quot;font-size:17px;font-weight:400;color:#435669&quot;&gt;Own matching PREPARE&lt;/div&gt;&lt;div style=&quot;font-size:16px;font-weight:400;color:#435669&quot;&gt;and same-view&lt;/div&gt;&lt;div style=&quot;font-size:16px;font-weight:400;color:#435669&quot;&gt;PREPARE certificate&lt;/div&gt;">
+          <mxGeometry x="515" y="18" width="214" height="62" as="geometry" />
+        </mxCell>
+        <mxCell style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#A64F1B;exitX=1;exitY=0.74;entryX=0;entryY=0.34;" id="edge3" parent="1" edge="1" source="prepared" target="fenced">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="582" y="162.06" />
+              <mxPoint x="664" y="254.64" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="from_prepared" parent="1" vertex="1" style="html=1;whiteSpace=wrap;verticalAlign=middle;align=center;fontFamily=Arial;fillColor=none;strokeColor=none;rounded=1;arcSize=10;strokeWidth=1.7;" value="&lt;div style=&quot;font-size:17px;font-weight:400;color:#435669&quot;&gt;Valid REVOKE&lt;/div&gt;">
+          <mxGeometry x="645" y="166" width="97" height="30" as="geometry" />
+        </mxCell>
+        <mxCell style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#A64F1B;exitX=0.5;exitY=1;entryX=0;entryY=0.75;" id="edge4" parent="1" edge="1" source="initial" target="fenced">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="97" y="294" />
+              <mxPoint x="630" y="294" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="from_initial" parent="1" vertex="1" style="html=1;whiteSpace=wrap;verticalAlign=middle;align=center;fontFamily=Arial;fillColor=none;strokeColor=none;rounded=1;arcSize=10;strokeWidth=1.7;" value="&lt;div style=&quot;font-size:17px;font-weight:400;color:#435669&quot;&gt;Valid REVOKE&lt;/div&gt;">
+          <mxGeometry x="235" y="257" width="143" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="retry" parent="1" vertex="1" style="html=1;whiteSpace=wrap;verticalAlign=middle;align=center;fontFamily=Arial;fillColor=none;strokeColor=none;rounded=1;arcSize=10;strokeWidth=1.7;" value="&lt;div style=&quot;font-size:18px;font-weight:400;color:#435669&quot;&gt;A matching terminal retry returns the stored signature.&lt;/div&gt;">
+          <mxGeometry x="13" y="310" width="716" height="36" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

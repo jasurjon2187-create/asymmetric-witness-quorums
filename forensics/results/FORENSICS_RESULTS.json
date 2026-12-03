@@ -1,0 +1,6724 @@
+{
+ "e1": [
+  {
+   "f": 1,
+   "compromised": 2,
+   "both_certificates": 1,
+   "culprits": 2,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 1,
+   "compromised": 2,
+   "both_certificates": 1,
+   "culprits": 2,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 1,
+   "compromised": 2,
+   "both_certificates": 1,
+   "culprits": 2,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 1,
+   "compromised": 2,
+   "both_certificates": 1,
+   "culprits": 2,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 1,
+   "compromised": 2,
+   "both_certificates": 1,
+   "culprits": 2,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 1,
+   "compromised": 2,
+   "both_certificates": 1,
+   "culprits": 2,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 1,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 2,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 1,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 2,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 1,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 2,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 1,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 2,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 1,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 2,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 1,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 2,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 1,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 2,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 1,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 2,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 1,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 2,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 1,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 2,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 1,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 2,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 1,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 2,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 3,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 4,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  },
+  {
+   "f": 2,
+   "compromised": 5,
+   "both_certificates": 1,
+   "culprits": 3,
+   "culprits_subset_of_compromised": 1,
+   "culprits_equal_intersection": 1,
+   "honest_accused": 0,
+   "records_verified": 1
+  }
+ ],
+ "e2": [
+  {
+   "f": 1,
+   "compromised": 1,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 2,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 1,
+   "compromised": 1,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 2,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 1,
+   "compromised": 1,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 2,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 1,
+   "compromised": 1,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 2,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 1,
+   "compromised": 1,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 2,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 1,
+   "compromised": 1,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 2,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 1,
+   "compromised": 1,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 2,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 1,
+   "compromised": 1,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 2,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 1,
+   "compromised": 1,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 2,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 1,
+   "compromised": 1,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 2,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 1,
+   "compromised": 1,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 2,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 1,
+   "compromised": 1,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 2,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  },
+  {
+   "f": 2,
+   "compromised": 2,
+   "rolled_back": 1,
+   "both_certificates": 1,
+   "culprits": 3,
+   "victim_identified": 1,
+   "culprits_equal_byz_plus_victim": 1
+  }
+ ],
+ "e3": [
+  {
+   "f": 1,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "transplant",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 0,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "foreign_key",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "transplant",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "foreign_key",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 0,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "transplant",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "foreign_key",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 0,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 0,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "transplant",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "foreign_key",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "transplant",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "foreign_key",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 0,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "transplant",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "foreign_key",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "transplant",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 0,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "foreign_key",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 0,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "transplant",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "foreign_key",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "transplant",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "foreign_key",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "transplant",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "foreign_key",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "transplant",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "foreign_key",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 0,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "transplant",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "foreign_key",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "transplant",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "foreign_key",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "transplant",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "foreign_key",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "transplant",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "foreign_key",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 0,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "transplant",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 0,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "foreign_key",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 0,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "transplant",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "foreign_key",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 0,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "transplant",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 0,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "foreign_key",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "transplant",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "foreign_key",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 0,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 0,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "transplant",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "foreign_key",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 0,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "transplant",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "foreign_key",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 1,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "transplant",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "foreign_key",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 2,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "transplant",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 2,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "foreign_key",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 2,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 2,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "transplant",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "foreign_key",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 2,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "transplant",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 2,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "foreign_key",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 2,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 2,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "transplant",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 2,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "foreign_key",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "transplant",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "foreign_key",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 2,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "transplant",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 2,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "foreign_key",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 2,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 2,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "transplant",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 2,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "foreign_key",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 2,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "transplant",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "foreign_key",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 2,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "transplant",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 2,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "foreign_key",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 2,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "transplant",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 0,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "foreign_key",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 2,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "transplant",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "foreign_key",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 0,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "transplant",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "foreign_key",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 2,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 2,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "transplant",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 0,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "foreign_key",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 2,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 2,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "transplant",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 2,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "foreign_key",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 2,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 0,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "transplant",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "foreign_key",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 2,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "transplant",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "foreign_key",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 0,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "transplant",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 2,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "foreign_key",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "transplant",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 2,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "foreign_key",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 2,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 2,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "transplant",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "foreign_key",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 2,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 2,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "transplant",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 2,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "foreign_key",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  },
+  {
+   "f": 2,
+   "mode": "random",
+   "fence_valid": 0,
+   "strict_status": "NO_VALID_CONFLICT",
+   "records": 0,
+   "honest_accused": 0,
+   "pair_records": 1,
+   "pair_honest_accused": 0
+  }
+ ],
+ "e4": [
+  {
+   "f": 1,
+   "witness": 0,
+   "mutation": "witness",
+   "accepted": 0
+  },
+  {
+   "f": 1,
+   "witness": 0,
+   "mutation": "txid",
+   "accepted": 0
+  },
+  {
+   "f": 1,
+   "witness": 0,
+   "mutation": "policy_id",
+   "accepted": 0
+  },
+  {
+   "f": 1,
+   "witness": 0,
+   "mutation": "final.view",
+   "accepted": 0
+  },
+  {
+   "f": 1,
+   "witness": 0,
+   "mutation": "final.signature",
+   "accepted": 0
+  },
+  {
+   "f": 1,
+   "witness": 0,
+   "mutation": "fence.signature",
+   "accepted": 0
+  },
+  {
+   "f": 1,
+   "witness": 0,
+   "mutation": "final.event.tx.amount_minor",
+   "accepted": 0
+  },
+  {
+   "f": 1,
+   "witness": 0,
+   "mutation": "fence.event.tx.payee",
+   "accepted": 0
+  },
+  {
+   "f": 1,
+   "witness": 0,
+   "mutation": "fence.event.kind",
+   "accepted": 0
+  },
+  {
+   "f": 1,
+   "witness": 0,
+   "mutation": "version",
+   "accepted": 0
+  },
+  {
+   "f": 1,
+   "witness": 0,
+   "mutation": "swap_signatures",
+   "accepted": 0
+  },
+  {
+   "f": 1,
+   "witness": 1,
+   "mutation": "witness",
+   "accepted": 0
+  },
+  {
+   "f": 1,
+   "witness": 1,
+   "mutation": "txid",
+   "accepted": 0
+  },
+  {
+   "f": 1,
+   "witness": 1,
+   "mutation": "policy_id",
+   "accepted": 0
+  },
+  {
+   "f": 1,
+   "witness": 1,
+   "mutation": "final.view",
+   "accepted": 0
+  },
+  {
+   "f": 1,
+   "witness": 1,
+   "mutation": "final.signature",
+   "accepted": 0
+  },
+  {
+   "f": 1,
+   "witness": 1,
+   "mutation": "fence.signature",
+   "accepted": 0
+  },
+  {
+   "f": 1,
+   "witness": 1,
+   "mutation": "final.event.tx.amount_minor",
+   "accepted": 0
+  },
+  {
+   "f": 1,
+   "witness": 1,
+   "mutation": "fence.event.tx.payee",
+   "accepted": 0
+  },
+  {
+   "f": 1,
+   "witness": 1,
+   "mutation": "fence.event.kind",
+   "accepted": 0
+  },
+  {
+   "f": 1,
+   "witness": 1,
+   "mutation": "version",
+   "accepted": 0
+  },
+  {
+   "f": 1,
+   "witness": 1,
+   "mutation": "swap_signatures",
+   "accepted": 0
+  },
+  {
+   "f": 2,
+   "witness": 0,
+   "mutation": "witness",
+   "accepted": 0
+  },
+  {
+   "f": 2,
+   "witness": 0,
+   "mutation": "txid",
+   "accepted": 0
+  },
+  {
+   "f": 2,
+   "witness": 0,
+   "mutation": "policy_id",
+   "accepted": 0
+  },
+  {
+   "f": 2,
+   "witness": 0,
+   "mutation": "final.view",
+   "accepted": 0
+  },
+  {
+   "f": 2,
+   "witness": 0,
+   "mutation": "final.signature",
+   "accepted": 0
+  },
+  {
+   "f": 2,
+   "witness": 0,
+   "mutation": "fence.signature",
+   "accepted": 0
+  },
+  {
+   "f": 2,
+   "witness": 0,
+   "mutation": "final.event.tx.amount_minor",
+   "accepted": 0
+  },
+  {
+   "f": 2,
+   "witness": 0,
+   "mutation": "fence.event.tx.payee",
+   "accepted": 0
+  },
+  {
+   "f": 2,
+   "witness": 0,
+   "mutation": "fence.event.kind",
+   "accepted": 0
+  },
+  {
+   "f": 2,
+   "witness": 0,
+   "mutation": "version",
+   "accepted": 0
+  },
+  {
+   "f": 2,
+   "witness": 0,
+   "mutation": "swap_signatures",
+   "accepted": 0
+  },
+  {
+   "f": 2,
+   "witness": 1,
+   "mutation": "witness",
+   "accepted": 0
+  },
+  {
+   "f": 2,
+   "witness": 1,
+   "mutation": "txid",
+   "accepted": 0
+  },
+  {
+   "f": 2,
+   "witness": 1,
+   "mutation": "policy_id",
+   "accepted": 0
+  },
+  {
+   "f": 2,
+   "witness": 1,
+   "mutation": "final.view",
+   "accepted": 0
+  },
+  {
+   "f": 2,
+   "witness": 1,
+   "mutation": "final.signature",
+   "accepted": 0
+  },
+  {
+   "f": 2,
+   "witness": 1,
+   "mutation": "fence.signature",
+   "accepted": 0
+  },
+  {
+   "f": 2,
+   "witness": 1,
+   "mutation": "final.event.tx.amount_minor",
+   "accepted": 0
+  },
+  {
+   "f": 2,
+   "witness": 1,
+   "mutation": "fence.event.tx.payee",
+   "accepted": 0
+  },
+  {
+   "f": 2,
+   "witness": 1,
+   "mutation": "fence.event.kind",
+   "accepted": 0
+  },
+  {
+   "f": 2,
+   "witness": 1,
+   "mutation": "version",
+   "accepted": 0
+  },
+  {
+   "f": 2,
+   "witness": 1,
+   "mutation": "swap_signatures",
+   "accepted": 0
+  },
+  {
+   "f": 2,
+   "witness": 2,
+   "mutation": "witness",
+   "accepted": 0
+  },
+  {
+   "f": 2,
+   "witness": 2,
+   "mutation": "txid",
+   "accepted": 0
+  },
+  {
+   "f": 2,
+   "witness": 2,
+   "mutation": "policy_id",
+   "accepted": 0
+  },
+  {
+   "f": 2,
+   "witness": 2,
+   "mutation": "final.view",
+   "accepted": 0
+  },
+  {
+   "f": 2,
+   "witness": 2,
+   "mutation": "final.signature",
+   "accepted": 0
+  },
+  {
+   "f": 2,
+   "witness": 2,
+   "mutation": "fence.signature",
+   "accepted": 0
+  },
+  {
+   "f": 2,
+   "witness": 2,
+   "mutation": "final.event.tx.amount_minor",
+   "accepted": 0
+  },
+  {
+   "f": 2,
+   "witness": 2,
+   "mutation": "fence.event.tx.payee",
+   "accepted": 0
+  },
+  {
+   "f": 2,
+   "witness": 2,
+   "mutation": "fence.event.kind",
+   "accepted": 0
+  },
+  {
+   "f": 2,
+   "witness": 2,
+   "mutation": "version",
+   "accepted": 0
+  },
+  {
+   "f": 2,
+   "witness": 2,
+   "mutation": "swap_signatures",
+   "accepted": 0
+  }
+ ],
+ "e5": [
+  {
+   "f": 1,
+   "first": "RECORDED",
+   "second": "EQUIVOCATION",
+   "culprits": [
+    0,
+    1
+   ]
+  },
+  {
+   "f": 2,
+   "first": "RECORDED",
+   "second": "EQUIVOCATION",
+   "culprits": [
+    0,
+    1,
+    2
+   ]
+  }
+ ]
+}

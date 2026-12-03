@@ -1,0 +1,118 @@
+{
+  "version": "XXXI.1",
+  "research_scope": "single-process synthetic; no real network",
+  "assumptions": "trusted registered user+bank keys, <=f faulty witnesses, durable locks, eventual q online for modeled recovery",
+  "split_masks": {
+    "1": 6,
+    "2": 70
+  },
+  "split_cases": 1216,
+  "recovered": 1216,
+  "independent_baseline_recovered": 0,
+  "prior_final_lock_subset_checks": {
+    "1": 4,
+    "2": 21
+  },
+  "packets": [
+    {
+      "f": 1,
+      "n": 4,
+      "q": 3,
+      "offline": 0,
+      "cases": 48,
+      "recovered": 48,
+      "baseline_terminal_recovered": 0,
+      "compact_bytes_median": 547.0,
+      "full_history_bytes_median": 1291.0,
+      "savings_pct_median": 57.6297,
+      "cert_bytes_median": 1514.0,
+      "auditor_bundle_median": 2087.0
+    },
+    {
+      "f": 1,
+      "n": 4,
+      "q": 3,
+      "offline": 1,
+      "cases": 48,
+      "recovered": 48,
+      "baseline_terminal_recovered": 0,
+      "compact_bytes_median": 547.0,
+      "full_history_bytes_median": 1291.0,
+      "savings_pct_median": 57.6297,
+      "cert_bytes_median": 1514.0,
+      "auditor_bundle_median": 2087.0
+    },
+    {
+      "f": 2,
+      "n": 7,
+      "q": 5,
+      "offline": 0,
+      "cases": 560,
+      "recovered": 560,
+      "baseline_terminal_recovered": 0,
+      "compact_bytes_median": 827.0,
+      "full_history_bytes_median": 2053.0,
+      "savings_pct_median": 59.7175,
+      "cert_bytes_median": 1962.0,
+      "auditor_bundle_median": 2815.0
+    },
+    {
+      "f": 2,
+      "n": 7,
+      "q": 5,
+      "offline": 2,
+      "cases": 560,
+      "recovered": 560,
+      "baseline_terminal_recovered": 0,
+      "compact_bytes_median": 827.0,
+      "full_history_bytes_median": 2053.0,
+      "savings_pct_median": 59.7175,
+      "cert_bytes_median": 1962.0,
+      "auditor_bundle_median": 2815.0
+    }
+  ],
+  "normal": [
+    {
+      "f": 1,
+      "n": 4,
+      "method": "LEGACY_1ROUND",
+      "trials": 120,
+      "median_ms": 1.5053,
+      "p95_ms": 1.8157,
+      "certificate_bytes": 814.0,
+      "signatures": 3
+    },
+    {
+      "f": 1,
+      "n": 4,
+      "method": "PREPARE_FINAL_2ROUND",
+      "trials": 120,
+      "median_ms": 3.8366,
+      "p95_ms": 4.3102,
+      "certificate_bytes": 1698.0,
+      "signatures": 6
+    },
+    {
+      "f": 2,
+      "n": 7,
+      "method": "LEGACY_1ROUND",
+      "trials": 120,
+      "median_ms": 2.396,
+      "p95_ms": 2.8654,
+      "certificate_bytes": 1026.0,
+      "signatures": 5
+    },
+    {
+      "f": 2,
+      "n": 7,
+      "method": "PREPARE_FINAL_2ROUND",
+      "trials": 120,
+      "median_ms": 7.6764,
+      "p95_ms": 8.5115,
+      "certificate_bytes": 2146.0,
+      "signatures": 10
+    }
+  ],
+  "no_claim": "NOT PBFT or HotStuff; not unconditional liveness or novel consensus; no external ledger settlement",
+  "negative_control": "resetting terminal votes can create two contradictory real Ed25519 certificates"
+}
